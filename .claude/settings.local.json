@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.anthropic.com)",
+      "mcp__plugin_context7_context7__resolve-library-id",
+      "mcp__plugin_context7_context7__query-docs",
+      "WebFetch(domain:www.notion.so)",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "mcp__plugin_playwright_playwright__browser_snapshot",
+      "mcp__plugin_playwright_playwright__browser_evaluate",
+      "WebFetch(domain:www.hardhatlaunch.com)",
+      "Bash(pdftotext '/home/islam/Downloads/notion-33b9693efe1b8033ad93d24c69be9ec8 \\(1\\).pdf' -)",
+      "Bash(rm -rf /home/islam/projects/buckett-workspace/.claude/.playwright-mcp)",
+      "Bash(rm -f /home/islam/projects/buckett-workspace/.claude/settings.local.json)",
+      "Bash(find . -name \"CLAUDE.md\" -not -path \"./CLAUDE.md\" -delete)",
+      "Bash(rm -f .claude/skills/*/SKILL.md)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(mv ad-factory *)",
+      "Bash(mv web-design-lab *)",
+      "Bash(mv visual-mind-map *)",
+      "Bash(mv booking-widget *)",
+      "Bash(mv client-pdf-reports *)",
+      "Bash(mv \"automating-seo-with-claude-code\" seo-automation)",
+      "Bash(mv \"better-pdfs-pitch-decks-reports-using-claude-code\" reports-generator)",
+      "Bash(mv \"claude-code-ads-strategy-research-planning-analyzation-etc\" ads-strategy)",
+      "Bash(mv \"claude-code-ai-ads-factory\" ad-factory)",
+      "Bash(mv \"claude-code-lead-segmentation-agent\" lead-segmentation)"
+    ]
+  }
+}
