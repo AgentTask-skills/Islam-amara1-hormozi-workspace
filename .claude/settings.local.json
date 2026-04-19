@@ -15,18 +15,18 @@
       "Bash(rm -f /home/islam/projects/buckett-workspace/.claude/settings.local.json)",
       "Bash(find . -name \"CLAUDE.md\" -not -path \"./CLAUDE.md\" -delete)",
       "Bash(rm -f .claude/skills/*/SKILL.md)",
-      "Bash(git init *)",
-      "Bash(git add *)",
-      "Bash(mv ad-factory *)",
-      "Bash(mv web-design-lab *)",
-      "Bash(mv visual-mind-map *)",
-      "Bash(mv booking-widget *)",
-      "Bash(mv client-pdf-reports *)",
-      "Bash(mv \"automating-seo-with-claude-code\" seo-automation)",
-      "Bash(mv \"better-pdfs-pitch-decks-reports-using-claude-code\" reports-generator)",
-      "Bash(mv \"claude-code-ads-strategy-research-planning-analyzation-etc\" ads-strategy)",
-      "Bash(mv \"claude-code-ai-ads-factory\" ad-factory)",
-      "Bash(mv \"claude-code-lead-segmentation-agent\" lead-segmentation)"
+      "Bash(git init .)",
+      "Bash(git add .)",
+      "Bash(mv ad-factory .claude/skills/marketingskills/skills/)",
+      "Bash(mv web-design-lab .claude/skills/marketingskills/skills/)",
+      "Bash(mv visual-mind-map .claude/skills/marketingskills/skills/)",
+      "Bash(mv booking-widget .claude/skills/marketingskills/skills/)",
+      "Bash(mv client-pdf-reports .claude/skills/marketingskills/skills/)",
+      "Bash(mv automating-seo-with-claude-code .claude/skills/marketingskills/skills/ seo-automation)",
+      "Bash(mv \"better-pdfs-pitch-decks-reports-using-claude-code\" .claude/skills/marketingskills/skills/ reports-generator)",
+      "Bash(mv \"claude-code-ads-strategy-research-planning-analyzation-etc\" .claude/skills/marketingskills/skills/ ads-strategy)",
+      "Bash(mv \"claude-code-ai-ads-factory\" .claude/skills/marketingskills/skills/ ad-factory)",
+      "Bash(mv \"claude-code-lead-segmentation-agent\" .claude/skills/marketingskills/skills/ lead-segmentation)"
     ]
   }
 }

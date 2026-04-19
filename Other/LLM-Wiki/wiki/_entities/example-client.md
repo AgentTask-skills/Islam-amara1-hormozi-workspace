@@ -2,7 +2,7 @@
 created: 2026-04-19
 updated: 2026-04-19
 tags: [entity, client, example]
-summary: Example client entity page — replace with actual client data
+summary: Example entity page — replace with actual client data
 ---
 
 # Example Client
@@ -11,13 +11,15 @@ summary: Example client entity page — replace with actual client data
 Replace with actual client overview.
 
 ## Industry
-Construction / Excavation
+_(Populated from client intake)_
 
 ## Services Used
+_(From HHL service offerings)_
 - Website Dev
 - SEO
 - Social Media
 - Marketing Campaigns
+- Business Optimization
 
 ## Key Decisions
 _(Populated from conversation history)_

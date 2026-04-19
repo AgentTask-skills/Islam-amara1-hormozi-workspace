@@ -2,8 +2,9 @@
   "mcpServers": {
     "miro-mcp": {
       "url": "https://mcp.miro.com/",
-      "disabled": false,
-      "autoApprove": []
+      "disabled": true,
+      "autoApprove": [],
+      "note": "UNVERIFIED - confirm Miro MCP is installed before enabling"
     }
   }
 }
