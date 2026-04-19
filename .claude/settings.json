@@ -1,5 +1,6 @@
 {
   "enabledPlugins": {
-    "miro@claude-plugins-official": true
+    "miro@claude-plugins-official": true,
+    "caveman@caveman": true
   }
 }
