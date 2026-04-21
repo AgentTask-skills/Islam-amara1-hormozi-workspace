@@ -28,5 +28,6 @@
       "Bash(mv \"claude-code-ai-ads-factory\" .claude/skills/marketingskills/skills/ ad-factory)",
       "Bash(mv \"claude-code-lead-segmentation-agent\" .claude/skills/marketingskills/skills/ lead-segmentation)"
     ]
-  }
+  },
+  "spinnerTipsEnabled": true
 }

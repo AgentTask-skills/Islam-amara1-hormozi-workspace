@@ -1,0 +1,28 @@
+#!/bin/bash
+# Provider switcher for Claude Code
+# Usage: /provider-switch <minimax|anthropic|status|list>
+
+TARGET="${1:-}"
+
+if [[ -z "$TARGET" ]]; then
+  echo "Usage: /provider-switch <minimax|anthropic|status|list>"
+  exit 1
+fi
+
+case "$TARGET" in
+  minimax|anthropic)
+    cc-switch --app claude provider switch "$TARGET"
+    echo "Switched to $TARGET. Restart Claude Code for env var changes."
+    ;;
+  status)
+    cc-switch --app claude provider current
+    ;;
+  list)
+    cc-switch --app claude provider list
+    ;;
+  *)
+    echo "Unknown provider: $TARGET"
+    echo "Valid: minimax, anthropic, status, list"
+    exit 1
+    ;;
+esac

@@ -1,0 +1,955 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - region
+    - generic [ref=e3]:
+      - link "Skip to content" [ref=e4] [cursor=pointer]:
+        - /url: "#start-of-content"
+      - banner [ref=e6]:
+        - heading "Navigation Menu" [level=2] [ref=e7]
+        - generic [ref=e9]:
+          - button "Toggle navigation" [ref=e11] [cursor=pointer]
+          - link "Homepage" [ref=e17] [cursor=pointer]:
+            - /url: /
+            - img [ref=e18]
+          - generic [ref=e20]:
+            - link "Sign in" [ref=e21] [cursor=pointer]:
+              - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsaladday%2Fcc-switch-cli%2Fblob%2Fmain%2FREADME.md
+            - button "Appearance settings" [ref=e24] [cursor=pointer]:
+              - img
+    - main [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e32]:
+            - img [ref=e33]
+            - link "SaladDay" [ref=e36] [cursor=pointer]:
+              - /url: /SaladDay
+            - generic [ref=e37]: /
+            - strong [ref=e38]:
+              - link "cc-switch-cli" [ref=e39] [cursor=pointer]:
+                - /url: /SaladDay/cc-switch-cli
+            - generic [ref=e40]: Public
+          - generic [ref=e41]:
+            - list:
+              - listitem [ref=e42]:
+                - link "You must be signed in to change notification settings" [ref=e43] [cursor=pointer]:
+                  - /url: /login?return_to=%2FSaladDay%2Fcc-switch-cli
+                  - img [ref=e44]
+                  - text: Notifications
+              - listitem [ref=e46]:
+                - link "Fork 117" [ref=e47] [cursor=pointer]:
+                  - /url: /login?return_to=%2FSaladDay%2Fcc-switch-cli
+                  - img [ref=e48]
+                  - text: Fork
+                  - generic "117" [ref=e50]
+              - listitem [ref=e51]:
+                - link "You must be signed in to star a repository" [ref=e53] [cursor=pointer]:
+                  - /url: /login?return_to=%2FSaladDay%2Fcc-switch-cli
+                  - img [ref=e54]
+                  - text: Star
+                  - generic "2009 users starred this repository" [ref=e56]: 2k
+        - navigation "Repository" [ref=e57]:
+          - list [ref=e58]:
+            - listitem [ref=e59]:
+              - link "Code" [ref=e60] [cursor=pointer]:
+                - /url: /SaladDay/cc-switch-cli
+                - img [ref=e61]
+                - generic [ref=e63]: Code
+            - listitem [ref=e64]:
+              - link "Issues 27" [ref=e65] [cursor=pointer]:
+                - /url: /SaladDay/cc-switch-cli/issues
+                - img [ref=e66]
+                - generic [ref=e69]: Issues
+                - generic "27" [ref=e70]
+            - listitem [ref=e71]:
+              - link "Pull requests 7" [ref=e72] [cursor=pointer]:
+                - /url: /SaladDay/cc-switch-cli/pulls
+                - img [ref=e73]
+                - generic [ref=e75]: Pull requests
+                - generic "7" [ref=e76]
+            - listitem [ref=e77]:
+              - link "Actions" [ref=e78] [cursor=pointer]:
+                - /url: /SaladDay/cc-switch-cli/actions
+                - img [ref=e79]
+                - generic [ref=e81]: Actions
+            - listitem [ref=e82]:
+              - link "Projects" [ref=e83] [cursor=pointer]:
+                - /url: /SaladDay/cc-switch-cli/projects
+                - img [ref=e84]
+                - generic [ref=e86]: Projects
+            - listitem [ref=e87]:
+              - link "Security and quality" [ref=e88] [cursor=pointer]:
+                - /url: /SaladDay/cc-switch-cli/security
+                - img [ref=e89]
+                - generic [ref=e91]: Security and quality
+            - listitem [ref=e92]
+          - button "Additional navigation options" [ref=e96] [cursor=pointer]:
+            - img
+      - generic [ref=e107]:
+        - generic [ref=e111]:
+          - generic [ref=e112]:
+            - heading "Expand file tree" [level=2] [ref=e114]:
+              - button "Expand file tree" [ref=e115] [cursor=pointer]:
+                - img [ref=e116]
+            - button "main branch" [ref=e120] [cursor=pointer]:
+              - generic [ref=e121]:
+                - generic [ref=e123]:
+                  - img [ref=e125]
+                  - generic [ref=e128]: main
+                - generic:
+                  - img
+            - generic [ref=e130]:
+              - navigation "Breadcrumbs" [ref=e131]:
+                - heading "Breadcrumbs" [level=2] [ref=e132]
+                - list [ref=e133]:
+                  - listitem [ref=e134]:
+                    - link "cc-switch-cli" [ref=e135] [cursor=pointer]:
+                      - /url: /SaladDay/cc-switch-cli/tree/main
+              - generic [ref=e136]:
+                - text: /
+                - heading "README.md" [level=1] [ref=e137]
+              - button "Copy path" [ref=e138] [cursor=pointer]:
+                - img [ref=e139]
+          - generic [ref=e144]:
+            - generic [ref=e147]:
+              - img [ref=e149]
+              - combobox "Go to file" [ref=e151]
+            - button "More file actions" [ref=e152] [cursor=pointer]:
+              - img [ref=e153]
+        - generic [ref=e155]:
+          - generic [ref=e157]:
+            - heading "Latest commit" [level=2] [ref=e158]
+            - generic [ref=e159]:
+              - generic [ref=e161]:
+                - link "SaladDay" [ref=e162] [cursor=pointer]:
+                  - /url: /SaladDay
+                  - img "SaladDay" [ref=e163]
+                - link "commits by SaladDay" [ref=e164] [cursor=pointer]:
+                  - /url: /SaladDay/cc-switch-cli/commits?author=SaladDay
+                  - text: SaladDay
+              - generic [ref=e165]:
+                - generic [ref=e167]:
+                  - link "（feat）Lower the shell completion activation barrier for issue" [ref=e168] [cursor=pointer]:
+                    - /url: /SaladDay/cc-switch-cli/commit/5e98f4fdb4529ca71c5d6621dd44541f08875e14
+                  - link "#113" [ref=e169] [cursor=pointer]:
+                    - /url: https://github.com/SaladDay/cc-switch-cli/issues/113
+                - button "Open commit details" [ref=e170] [cursor=pointer]:
+                  - img [ref=e171]
+            - generic [ref=e173]:
+              - generic [ref=e175]:
+                - link "Commit 5e98f4f" [ref=e176] [cursor=pointer]:
+                  - /url: /SaladDay/cc-switch-cli/commit/5e98f4fdb4529ca71c5d6621dd44541f08875e14
+                  - text: 5e98f4f
+                - text: ·
+                - generic "Apr 17, 2026, 3:11 PM GMT+1" [ref=e177]: Apr 17, 20264 days ago
+              - generic [ref=e178]:
+                - heading "History" [level=2] [ref=e179]
+                - link "View commit history for this file." [ref=e181] [cursor=pointer]:
+                  - /url: /SaladDay/cc-switch-cli/commits/main/README.md
+                  - generic [ref=e182]:
+                    - generic:
+                      - img
+          - generic [ref=e184]:
+            - generic "22.6 KB" [ref=e188]: 585 lines (432 loc) · 22.6 KB
+            - generic [ref=e190]:
+              - heading "File metadata and controls" [level=2] [ref=e191]
+              - list "File view" [ref=e193]:
+                - listitem [ref=e194]:
+                  - button "Preview" [ref=e195] [cursor=pointer]:
+                    - generic [ref=e197]: Preview
+                - listitem [ref=e198]:
+                  - button "Code" [ref=e199] [cursor=pointer]:
+                    - generic [ref=e201]: Code
+                - listitem [ref=e202]:
+                  - button "Blame" [ref=e203] [cursor=pointer]:
+                    - generic [ref=e205]: Blame
+              - generic [ref=e206]:
+                - generic [ref=e208]:
+                  - link "Raw" [ref=e210] [cursor=pointer]:
+                    - /url: https://github.com/saladday/cc-switch-cli/raw/refs/heads/main/README.md
+                    - generic [ref=e212]: Raw
+                  - button "Copy raw file" [ref=e214] [cursor=pointer]:
+                    - img [ref=e215]
+                  - button "Download raw file" [ref=e219] [cursor=pointer]:
+                    - img [ref=e220]
+                - button "Outline" [ref=e223] [cursor=pointer]:
+                  - img [ref=e224]
+            - region [ref=e227]:
+              - article [ref=e229]:
+                - generic [ref=e230]:
+                  - generic [ref=e231]:
+                    - heading "CC-Switch CLI" [level=1] [ref=e232]
+                    - 'link "Permalink: CC-Switch CLI" [ref=e233] [cursor=pointer]':
+                      - /url: "#cc-switch-cli"
+                      - img [ref=e234]
+                  - paragraph [ref=e236]:
+                    - link "Version" [ref=e237] [cursor=pointer]:
+                      - /url: https://github.com/saladday/cc-switch-cli/releases
+                      - img "Version" [ref=e238]
+                    - link "Platform" [ref=e239] [cursor=pointer]:
+                      - /url: https://github.com/saladday/cc-switch-cli/releases
+                      - img "Platform" [ref=e240]
+                    - link "Built with Rust" [ref=e241] [cursor=pointer]:
+                      - /url: https://www.rust-lang.org/
+                      - img "Built with Rust" [ref=e242]
+                    - link "License" [ref=e243] [cursor=pointer]:
+                      - /url: /SaladDay/cc-switch-cli/blob/main/LICENSE
+                      - img "License" [ref=e244]
+                  - paragraph [ref=e245]:
+                    - link "SaladDay%2Fcc-switch-cli | Trendshift" [ref=e246] [cursor=pointer]:
+                      - /url: https://trendshift.io/repositories/22544
+                      - img "SaladDay%2Fcc-switch-cli | Trendshift" [ref=e247]
+                  - paragraph [ref=e248]:
+                    - strong [ref=e249]: Command-Line Management Tool for Claude Code, Codex, Gemini, OpenCode & OpenClaw
+                  - paragraph [ref=e250]: Unified management for Claude Code, Codex, Gemini, OpenCode, and OpenClaw provider configurations, plus app-specific support for MCP servers, skills, prompts, local proxy routes, and environment checks.
+                  - paragraph [ref=e251]:
+                    - text: English |
+                    - link "中文" [ref=e252] [cursor=pointer]:
+                      - /url: /SaladDay/cc-switch-cli/blob/main/README_ZH.md
+                - separator [ref=e253]
+                - generic [ref=e254]:
+                  - heading "📖 About" [level=2] [ref=e255]
+                  - 'link "Permalink: 📖 About" [ref=e256] [cursor=pointer]':
+                    - /url: "#-about"
+                    - img [ref=e257]
+                - paragraph [ref=e259]:
+                  - text: This project is a
+                  - strong [ref=e260]: CLI fork
+                  - text: of
+                  - link "CC-Switch" [ref=e261] [cursor=pointer]:
+                    - /url: https://github.com/farion1231/cc-switch
+                  - text: .
+                - paragraph [ref=e262]: 🔄 The WebDAV sync feature is fully compatible with the upstream project.
+                - paragraph [ref=e263]:
+                  - strong [ref=e264]: "Credits:"
+                  - text: Original architecture and core functionality from
+                  - link "farion1231/cc-switch" [ref=e265] [cursor=pointer]:
+                    - /url: https://github.com/farion1231/cc-switch
+                - separator [ref=e266]
+                - generic [ref=e267]:
+                  - heading "🆕 What's New in 5.3.3" [level=2] [ref=e268]
+                  - 'link "Permalink: 🆕 What''s New in 5.3.3" [ref=e269] [cursor=pointer]':
+                    - /url: "#-whats-new-in-533"
+                    - img [ref=e270]
+                - generic [ref=e273]:
+                  - heading "🩹 Patch release for Codex auth safety, proxy hot-switching, and newer database imports" [level=3] [ref=e274]:
+                    - strong [ref=e275]: 🩹 Patch release for Codex auth safety, proxy hot-switching, and newer database imports
+                  - 'link "Permalink: 🩹 Patch release for Codex auth safety, proxy hot-switching, and newer database imports" [ref=e276] [cursor=pointer]':
+                    - /url: "#-patch-release-for-codex-auth-safety-proxy-hot-switching-and-newer-database-imports"
+                    - img [ref=e277]
+                - list [ref=e279]:
+                  - listitem [ref=e280]: Preserve official Codex auth snapshots during provider edits so switching back to the official path no longer drops stored login state.
+                  - listitem [ref=e281]: Switch the active proxy target immediately while takeover is already running, without requiring a manual proxy restart.
+                  - listitem [ref=e282]: Support importing and upgrading newer schema v8 databases through the staged migration path now expected by the current backend.
+                  - listitem [ref=e283]: Keep corrected pricing data and new tracking tables aligned between migrated databases and freshly initialized local databases.
+                - separator [ref=e284]
+                - generic [ref=e285]:
+                  - heading "❤️ Sponsor" [level=2] [ref=e286]
+                  - 'link "Permalink: ❤️ Sponsor" [ref=e287] [cursor=pointer]':
+                    - /url: "#️-sponsor"
+                    - img [ref=e288]
+                - table [ref=e291]:
+                  - rowgroup [ref=e292]:
+                    - 'row "PackyCode Thanks to PackyCode for sponsoring this project! PackyCode is a reliable and efficient API relay service provider, offering relay services for Claude Code, Codex, Gemini, and more. PackyCode provides special discounts for our software users: register via this link and use promo code cc-switch-cli when recharging to get 10% off." [ref=e293]':
+                      - cell "PackyCode" [ref=e294]:
+                        - link "PackyCode" [ref=e295] [cursor=pointer]:
+                          - /url: https://www.packyapi.com/register?aff=cc-switch-cli
+                          - img "PackyCode" [ref=e296]
+                      - 'cell "Thanks to PackyCode for sponsoring this project! PackyCode is a reliable and efficient API relay service provider, offering relay services for Claude Code, Codex, Gemini, and more. PackyCode provides special discounts for our software users: register via this link and use promo code cc-switch-cli when recharging to get 10% off." [ref=e297]':
+                        - text: Thanks to PackyCode for sponsoring this project! PackyCode is a reliable and efficient API relay service provider, offering relay services for Claude Code, Codex, Gemini, and more.
+                        - text: "PackyCode provides special discounts for our software users: register via"
+                        - link "this link" [ref=e298] [cursor=pointer]:
+                          - /url: https://www.packyapi.com/register?aff=cc-switch-cli
+                        - text: and use promo code
+                        - code [ref=e299]: cc-switch-cli
+                        - text: when recharging to get 10% off.
+                    - 'row "AICodeMirror Thanks to AICodeMirror for sponsoring this project! AICodeMirror provides official high-stability relay services for Claude Code / Codex / Gemini CLI, with enterprise-grade concurrency, fast invoicing, and 24/7 dedicated technical support. Claude Code / Codex / Gemini official channels at 38% / 2% / 9% of original price, with extra discounts on top-ups! AICodeMirror offers special benefits for cc-switch-cli users: register via this link to enjoy 20% off your first top-up, and enterprise customers can get up to 25% off!" [ref=e300]':
+                      - cell "AICodeMirror" [ref=e301]:
+                        - link "AICodeMirror" [ref=e302] [cursor=pointer]:
+                          - /url: https://www.aicodemirror.com/register?invitecode=77V9EA
+                          - img "AICodeMirror" [ref=e303]
+                      - 'cell "Thanks to AICodeMirror for sponsoring this project! AICodeMirror provides official high-stability relay services for Claude Code / Codex / Gemini CLI, with enterprise-grade concurrency, fast invoicing, and 24/7 dedicated technical support. Claude Code / Codex / Gemini official channels at 38% / 2% / 9% of original price, with extra discounts on top-ups! AICodeMirror offers special benefits for cc-switch-cli users: register via this link to enjoy 20% off your first top-up, and enterprise customers can get up to 25% off!" [ref=e304]':
+                        - text: "Thanks to AICodeMirror for sponsoring this project! AICodeMirror provides official high-stability relay services for Claude Code / Codex / Gemini CLI, with enterprise-grade concurrency, fast invoicing, and 24/7 dedicated technical support. Claude Code / Codex / Gemini official channels at 38% / 2% / 9% of original price, with extra discounts on top-ups! AICodeMirror offers special benefits for cc-switch-cli users: register via"
+                        - link "this link" [ref=e305] [cursor=pointer]:
+                          - /url: https://www.aicodemirror.com/register?invitecode=77V9EA
+                        - text: to enjoy 20% off your first top-up, and enterprise customers can get up to 25% off!
+                    - 'row "RightCode Thanks to RightCode for sponsoring this project! RightCode reliably provides routing services for models such as Claude Code, Codex, and Gemini. It features a highly cost-effective Codex monthly subscription plan and supports quota rollovers—unused quota from one day can be carried over and used the next day. RightCode offers a special deal for CC-Switch CLI users: register via this link and get 25% bonus pay-as-you-go credits on every top-up!" [ref=e306]':
+                      - cell "RightCode" [ref=e307]:
+                        - link "RightCode" [ref=e308] [cursor=pointer]:
+                          - /url: https://www.right.codes/register?aff=ccswitch-cli
+                          - img "RightCode" [ref=e309]
+                      - 'cell "Thanks to RightCode for sponsoring this project! RightCode reliably provides routing services for models such as Claude Code, Codex, and Gemini. It features a highly cost-effective Codex monthly subscription plan and supports quota rollovers—unused quota from one day can be carried over and used the next day. RightCode offers a special deal for CC-Switch CLI users: register via this link and get 25% bonus pay-as-you-go credits on every top-up!" [ref=e310]':
+                        - text: Thanks to RightCode for sponsoring this project! RightCode reliably provides routing services for models such as Claude Code, Codex, and Gemini. It features a highly cost-effective Codex monthly subscription plan and supports quota rollovers—unused quota from one day can be carried over and used the next day.
+                        - text: "RightCode offers a special deal for CC-Switch CLI users: register via"
+                        - link "this link" [ref=e311] [cursor=pointer]:
+                          - /url: https://www.right.codes/register?aff=ccswitch-cli
+                        - text: and get 25% bonus pay-as-you-go credits on every top-up!
+                    - 'row "DDS Thanks to DDS for sponsoring this project! DDS Hub is a reliable and high-performance Claude API proxy service. DDS Hub provides cost-effective domestic Claude direct acceleration services for both individual and enterprise users. We offer stable and low-latency Claude Max number pools, with full support for Claude Haiku, Opus, Sonnet and other flagship models. Invoices are available for recharges of 1000 RMB or more. Enterprise customers can also enjoy customized grouping and dedicated technical support services. Exclusive benefit for CC-Switch CLI users: register via this link and enjoy an extra 10% credit on your first recharge (please contact the group admin to claim after recharging)!" [ref=e312]':
+                      - cell "DDS" [ref=e313]:
+                        - link "DDS" [ref=e314] [cursor=pointer]:
+                          - /url: https://ddshub.short.gy/ccscli
+                          - img "DDS" [ref=e315]
+                      - 'cell "Thanks to DDS for sponsoring this project! DDS Hub is a reliable and high-performance Claude API proxy service. DDS Hub provides cost-effective domestic Claude direct acceleration services for both individual and enterprise users. We offer stable and low-latency Claude Max number pools, with full support for Claude Haiku, Opus, Sonnet and other flagship models. Invoices are available for recharges of 1000 RMB or more. Enterprise customers can also enjoy customized grouping and dedicated technical support services. Exclusive benefit for CC-Switch CLI users: register via this link and enjoy an extra 10% credit on your first recharge (please contact the group admin to claim after recharging)!" [ref=e316]':
+                        - text: Thanks to DDS for sponsoring this project! DDS Hub is a reliable and high-performance Claude API proxy service. DDS Hub provides cost-effective domestic Claude direct acceleration services for both individual and enterprise users. We offer stable and low-latency Claude Max number pools, with full support for Claude Haiku, Opus, Sonnet and other flagship models. Invoices are available for recharges of 1000 RMB or more. Enterprise customers can also enjoy customized grouping and dedicated technical support services.
+                        - text: "Exclusive benefit for CC-Switch CLI users: register via"
+                        - link "this link" [ref=e317] [cursor=pointer]:
+                          - /url: https://ddshub.short.gy/ccscli
+                        - text: and enjoy an extra 10% credit on your first recharge (please contact the group admin to claim after recharging)!
+                - separator [ref=e318]
+                - generic [ref=e319]:
+                  - heading "📸 Screenshots" [level=2] [ref=e320]
+                  - 'link "Permalink: 📸 Screenshots" [ref=e321] [cursor=pointer]':
+                    - /url: "#-screenshots"
+                    - img [ref=e322]
+                - generic [ref=e324]:
+                  - generic [ref=e325]:
+                    - heading "Home" [level=3] [ref=e326]
+                    - 'link "Permalink: Home" [ref=e327] [cursor=pointer]':
+                      - /url: "#home"
+                      - img [ref=e328]
+                  - link "Home" [ref=e330] [cursor=pointer]:
+                    - /url: /SaladDay/cc-switch-cli/blob/main/assets/screenshots/home-en.png
+                    - img "Home" [ref=e331]
+                - table [ref=e333]:
+                  - rowgroup [ref=e334]:
+                    - row "Switch Settings" [ref=e335]:
+                      - columnheader "Switch" [ref=e336]
+                      - columnheader "Settings" [ref=e337]
+                    - row "Switch Settings" [ref=e338]:
+                      - cell "Switch" [ref=e339]:
+                        - link "Switch" [ref=e340] [cursor=pointer]:
+                          - /url: /SaladDay/cc-switch-cli/blob/main/assets/screenshots/switch-en.png
+                          - img "Switch" [ref=e341]
+                      - cell "Settings" [ref=e342]:
+                        - link "Settings" [ref=e343] [cursor=pointer]:
+                          - /url: /SaladDay/cc-switch-cli/blob/main/assets/screenshots/settings-en.png
+                          - img "Settings" [ref=e344]
+                - generic [ref=e345]:
+                  - heading "🚀 Quick Start" [level=2] [ref=e346]
+                  - 'link "Permalink: 🚀 Quick Start" [ref=e347] [cursor=pointer]':
+                    - /url: "#-quick-start"
+                    - img [ref=e348]
+                - paragraph [ref=e350]:
+                  - strong [ref=e351]: Interactive Mode (Recommended)
+                - generic [ref=e352]:
+                  - generic [ref=e353]: cc-switch
+                  - button "Copy" [ref=e355] [cursor=pointer]:
+                    - img [ref=e356]
+                - paragraph [ref=e359]: 🤩 Follow on-screen menus to explore features.
+                - paragraph [ref=e360]:
+                  - strong [ref=e361]: Command-Line Mode
+                - generic [ref=e362]:
+                  - generic [ref=e363]:
+                    - text: cc-switch provider list
+                    - generic [ref=e364]: "# List providers"
+                    - text: cc-switch provider switch <id>
+                    - generic [ref=e365]: "# Switch provider"
+                    - text: cc-switch provider export <id>
+                    - generic [ref=e366]: "# Export a Claude provider to a standalone settings file"
+                    - text: cc-switch provider stream-check <id>
+                    - generic [ref=e367]: "# Check provider stream health"
+                    - text: cc-switch config webdav show
+                    - generic [ref=e368]: "# Inspect WebDAV sync settings"
+                    - text: cc-switch env tools
+                    - generic [ref=e369]: "# Check local CLI tools"
+                    - text: cc-switch mcp sync
+                    - generic [ref=e370]: "# Sync MCP servers"
+                    - text: cc-switch proxy show
+                    - generic [ref=e371]: "# Inspect proxy routes and status"
+                    - generic [ref=e372]: "# Use the global `--app` flag to target specific applications:"
+                    - text: cc-switch --app claude provider list
+                    - generic [ref=e373]: "# Manage Claude providers"
+                    - text: cc-switch --app codex mcp sync
+                    - generic [ref=e374]: "# Sync Codex MCP servers"
+                    - text: cc-switch --app gemini prompts list
+                    - generic [ref=e375]: "# List Gemini prompts"
+                    - text: cc-switch --app openclaw provider list
+                    - generic [ref=e376]: "# Manage OpenClaw providers"
+                    - generic [ref=e377]: "# Supported apps: `claude` (default), `codex`, `gemini`, `opencode`, `openclaw`"
+                  - button "Copy" [ref=e379] [cursor=pointer]:
+                    - img [ref=e380]
+                - paragraph [ref=e383]: See the "Features" section for full command list.
+                - separator [ref=e384]
+                - generic [ref=e385]:
+                  - heading "📥 Installation" [level=2] [ref=e386]
+                  - 'link "Permalink: 📥 Installation" [ref=e387] [cursor=pointer]':
+                    - /url: "#-installation"
+                    - img [ref=e388]
+                - generic [ref=e390]:
+                  - 'heading "Method 1: Quick Install (macOS / Linux)" [level=3] [ref=e391]'
+                  - 'link "Permalink: Method 1: Quick Install (macOS / Linux)" [ref=e392] [cursor=pointer]':
+                    - /url: "#method-1-quick-install-macos--linux"
+                    - img [ref=e393]
+                - blockquote [ref=e395]:
+                  - paragraph [ref=e396]: "Windows users: see Manual Installation below."
+                - generic [ref=e397]:
+                  - generic [ref=e398]: curl -fsSL https://github.com/SaladDay/cc-switch-cli/releases/latest/download/install.sh | bash
+                  - button "Copy" [ref=e400] [cursor=pointer]:
+                    - img [ref=e401]
+                - paragraph [ref=e404]:
+                  - text: This installs
+                  - code [ref=e405]: cc-switch
+                  - text: to
+                  - code [ref=e406]: ~/.local/bin
+                  - text: . Set
+                  - code [ref=e407]: CC_SWITCH_INSTALL_DIR
+                  - text: to change the target directory.
+                - list [ref=e408]:
+                  - listitem [ref=e409]:
+                    - text: If the target already exists, the installer prompts in TTY and refuses to overwrite in non-interactive shells unless
+                    - code [ref=e410]: CC_SWITCH_FORCE=1
+                    - text: is set.
+                  - listitem [ref=e411]:
+                    - text: On Linux, set
+                    - code [ref=e412]: CC_SWITCH_LINUX_LIBC=glibc
+                    - text: if you need the glibc build.
+                - group [ref=e413]:
+                  - generic "Manual Installation" [ref=e414] [cursor=pointer]
+                - generic [ref=e415]:
+                  - 'heading "Method 2: Build from Source" [level=3] [ref=e416]'
+                  - 'link "Permalink: Method 2: Build from Source" [ref=e417] [cursor=pointer]':
+                    - /url: "#method-2-build-from-source"
+                    - img [ref=e418]
+                - paragraph [ref=e420]:
+                  - strong [ref=e421]: "Prerequisites:"
+                - list [ref=e422]:
+                  - listitem [ref=e423]:
+                    - text: Rust 1.85+ (
+                    - link "install via rustup" [ref=e424] [cursor=pointer]:
+                      - /url: https://rustup.rs/
+                    - text: )
+                - paragraph [ref=e425]:
+                  - strong [ref=e426]: "Build:"
+                - generic [ref=e427]:
+                  - generic [ref=e428]:
+                    - text: git clone https://github.com/saladday/cc-switch-cli.git cd cc-switch-cli/src-tauri cargo build --release
+                    - generic [ref=e429]: "# Binary location: ./target/release/cc-switch"
+                  - button "Copy" [ref=e431] [cursor=pointer]:
+                    - img [ref=e432]
+                - paragraph [ref=e435]:
+                  - strong [ref=e436]: "Install to System:"
+                - generic [ref=e437]:
+                  - generic [ref=e438]:
+                    - generic [ref=e439]: "# macOS/Linux"
+                    - text: sudo cp target/release/cc-switch /usr/local/bin/
+                    - generic [ref=e440]: "# Windows"
+                    - text: copy target\release\cc-switch.exe C:\Windows\System32\
+                  - button "Copy" [ref=e442] [cursor=pointer]:
+                    - img [ref=e443]
+                - separator [ref=e446]
+                - generic [ref=e447]:
+                  - heading "✨ Features" [level=2] [ref=e448]
+                  - 'link "Permalink: ✨ Features" [ref=e449] [cursor=pointer]':
+                    - /url: "#-features"
+                    - img [ref=e450]
+                - generic [ref=e452]:
+                  - heading "🔌 Provider Management" [level=3] [ref=e453]
+                  - 'link "Permalink: 🔌 Provider Management" [ref=e454] [cursor=pointer]':
+                    - /url: "#-provider-management"
+                    - img [ref=e455]
+                - paragraph [ref=e457]:
+                  - text: Manage API configurations for
+                  - strong [ref=e458]: Claude Code
+                  - text: ","
+                  - strong [ref=e459]: Codex
+                  - text: ","
+                  - strong [ref=e460]: Gemini
+                  - text: ","
+                  - strong [ref=e461]: OpenCode
+                  - text: ", and"
+                  - strong [ref=e462]: OpenClaw
+                  - text: .
+                - paragraph [ref=e463]:
+                  - strong [ref=e464]: "Features:"
+                  - text: One-click switching, standalone Claude settings export, multi-endpoint support, API key management, remote model discovery, and per-app diagnostics such as speed testing or stream health checks where supported.
+                - generic [ref=e465]:
+                  - generic [ref=e466]:
+                    - text: cc-switch provider list
+                    - generic [ref=e467]: "# List all providers"
+                    - text: cc-switch provider current
+                    - generic [ref=e468]: "# Show current provider"
+                    - text: cc-switch provider switch <id>
+                    - generic [ref=e469]: "# Switch provider"
+                    - text: cc-switch provider add
+                    - generic [ref=e470]: "# Add new provider"
+                    - text: cc-switch provider edit <id>
+                    - generic [ref=e471]: "# Edit existing provider"
+                    - text: cc-switch provider duplicate <id>
+                    - generic [ref=e472]: "# Duplicate a provider"
+                    - text: cc-switch provider delete <id>
+                    - generic [ref=e473]: "# Delete provider"
+                    - text: cc-switch provider export <id>
+                    - generic [ref=e474]: "# Export to ./.claude/settings.local.json for Claude auto-load"
+                    - text: cc-switch provider speedtest <id>
+                    - generic [ref=e475]: "# Test API latency"
+                    - text: cc-switch provider stream-check <id>
+                    - generic [ref=e476]: "# Run stream health check"
+                    - text: cc-switch provider fetch-models <id>
+                    - generic [ref=e477]: "# Fetch remote model list"
+                    - text: cc-switch provider export <id> --output ~/.claude/settings-demo.json
+                    - generic [ref=e478]: "# Custom settings file path"
+                  - button "Copy" [ref=e480] [cursor=pointer]:
+                    - img [ref=e481]
+                - generic [ref=e484]:
+                  - heading "🛠️ MCP Server Management" [level=3] [ref=e485]
+                  - 'link "Permalink: 🛠️ MCP Server Management" [ref=e486] [cursor=pointer]':
+                    - /url: "#️-mcp-server-management"
+                    - img [ref=e487]
+                - paragraph [ref=e489]: Manage Model Context Protocol servers across Claude, Codex, Gemini, and OpenCode.
+                - paragraph [ref=e490]:
+                  - strong [ref=e491]: "Features:"
+                  - text: Unified management, multi-app support, three transport types (stdio/http/sse), automatic sync, and live-config adapters for TOML and JSON targets.
+                - generic [ref=e492]:
+                  - generic [ref=e493]:
+                    - text: cc-switch mcp list
+                    - generic [ref=e494]: "# List all MCP servers"
+                    - text: cc-switch mcp add
+                    - generic [ref=e495]: "# Add new MCP server (interactive)"
+                    - text: cc-switch mcp edit <id>
+                    - generic [ref=e496]: "# Edit MCP server"
+                    - text: cc-switch mcp delete <id>
+                    - generic [ref=e497]: "# Delete MCP server"
+                    - text: cc-switch mcp enable <id> --app claude
+                    - generic [ref=e498]: "# Enable for specific app"
+                    - text: cc-switch mcp disable <id> --app claude
+                    - generic [ref=e499]: "# Disable for specific app"
+                    - text: cc-switch mcp validate <command>
+                    - generic [ref=e500]: "# Validate command in PATH"
+                    - text: cc-switch mcp sync
+                    - generic [ref=e501]: "# Sync to live files"
+                    - text: cc-switch mcp import --app claude
+                    - generic [ref=e502]: "# Import from live config"
+                  - button "Copy" [ref=e504] [cursor=pointer]:
+                    - img [ref=e505]
+                - generic [ref=e508]:
+                  - heading "💬 Prompts Management" [level=3] [ref=e509]
+                  - 'link "Permalink: 💬 Prompts Management" [ref=e510] [cursor=pointer]':
+                    - /url: "#-prompts-management"
+                    - img [ref=e511]
+                - paragraph [ref=e513]: Manage system prompt presets for AI coding assistants.
+                - paragraph [ref=e514]:
+                  - strong [ref=e515]: "Cross-app support:"
+                  - text: Claude (
+                  - code [ref=e516]: CLAUDE.md
+                  - text: ), Codex (
+                  - code [ref=e517]: AGENTS.md
+                  - text: ), Gemini (
+                  - code [ref=e518]: GEMINI.md
+                  - text: ), OpenCode (
+                  - code [ref=e519]: AGENTS.md
+                  - text: ), OpenClaw (
+                  - code [ref=e520]: AGENTS.md
+                  - text: ).
+                - generic [ref=e521]:
+                  - generic [ref=e522]:
+                    - text: cc-switch prompts list
+                    - generic [ref=e523]: "# List prompt presets"
+                    - text: cc-switch prompts current
+                    - generic [ref=e524]: "# Show current active prompt"
+                    - text: cc-switch prompts activate <id>
+                    - generic [ref=e525]: "# Activate prompt"
+                    - text: cc-switch prompts deactivate
+                    - generic [ref=e526]: "# Deactivate current active prompt"
+                    - text: cc-switch prompts create
+                    - generic [ref=e527]: "# Create new prompt preset"
+                    - text: cc-switch prompts edit <id>
+                    - generic [ref=e528]: "# Edit prompt preset"
+                    - text: cc-switch prompts show <id>
+                    - generic [ref=e529]: "# Display full content"
+                    - text: cc-switch prompts delete <id>
+                    - generic [ref=e530]: "# Delete prompt"
+                  - button "Copy" [ref=e532] [cursor=pointer]:
+                    - img [ref=e533]
+                - generic [ref=e536]:
+                  - heading "🎯 Skills Management" [level=3] [ref=e537]
+                  - 'link "Permalink: 🎯 Skills Management" [ref=e538] [cursor=pointer]':
+                    - /url: "#-skills-management"
+                    - img [ref=e539]
+                - paragraph [ref=e541]: Manage and extend Claude Code/Codex/Gemini/OpenCode capabilities with community skills.
+                - paragraph [ref=e542]:
+                  - strong [ref=e543]: "Features:"
+                  - text: SSOT-based skills store, multi-app enable/disable, sync to app directories, unmanaged scan/import, repo discovery.
+                - generic [ref=e544]:
+                  - generic [ref=e545]:
+                    - text: cc-switch skills list
+                    - generic [ref=e546]: "# List installed skills"
+                    - text: cc-switch skills discover <query>
+                    - generic [ref=e547]: "# Discover available skills (alias: search)"
+                    - text: cc-switch skills install <name>
+                    - generic [ref=e548]: "# Install a skill"
+                    - text: cc-switch skills uninstall <name>
+                    - generic [ref=e549]: "# Uninstall a skill"
+                    - text: cc-switch skills enable <name>
+                    - generic [ref=e550]: "# Enable for current app (--app)"
+                    - text: cc-switch skills disable <name>
+                    - generic [ref=e551]: "# Disable for current app (--app)"
+                    - text: cc-switch skills info <name>
+                    - generic [ref=e552]: "# Show skill information"
+                    - text: cc-switch skills sync
+                    - generic [ref=e553]: "# Sync enabled skills to app dirs"
+                    - text: cc-switch skills sync-method [m]
+                    - generic [ref=e554]: "# Show/set sync method (auto|symlink|copy)"
+                    - text: cc-switch skills scan-unmanaged
+                    - generic [ref=e555]: "# Scan unmanaged skills in app dirs"
+                    - text: cc-switch skills import-from-apps
+                    - generic [ref=e556]: "# Import unmanaged skills into SSOT"
+                    - text: cc-switch skills repos list
+                    - generic [ref=e557]: "# List skill repositories"
+                    - text: cc-switch skills repos add <repo>
+                    - generic [ref=e558]: "# Add repo (owner/name[@branch] or GitHub URL)"
+                    - text: cc-switch skills repos remove <repo>
+                    - generic [ref=e559]: "# Remove repo (owner/name or GitHub URL)"
+                    - text: cc-switch skills repos enable <repo>
+                    - generic [ref=e560]: "# Enable repo without changing branch"
+                    - text: cc-switch skills repos disable <repo>
+                    - generic [ref=e561]: "# Disable repo without changing branch"
+                  - button "Copy" [ref=e563] [cursor=pointer]:
+                    - img [ref=e564]
+                - generic [ref=e567]:
+                  - heading "⚙️ Configuration Management" [level=3] [ref=e568]
+                  - 'link "Permalink: ⚙️ Configuration Management" [ref=e569] [cursor=pointer]':
+                    - /url: "#️-configuration-management"
+                    - img [ref=e570]
+                - paragraph [ref=e572]: Manage configuration backups, imports, and exports.
+                - paragraph [ref=e573]:
+                  - strong [ref=e574]: "Features:"
+                  - text: Custom backup naming, interactive backup selection, automatic rotation (keep 10), import/export, common snippets, WebDAV sync.
+                - generic [ref=e575]:
+                  - generic [ref=e576]:
+                    - text: cc-switch config show
+                    - generic [ref=e577]: "# Display configuration"
+                    - text: cc-switch config path
+                    - generic [ref=e578]: "# Show config file paths"
+                    - text: cc-switch config validate
+                    - generic [ref=e579]: "# Validate config file"
+                    - generic [ref=e580]: "# Common snippet (shared settings across providers)"
+                    - generic [ref=e581]: "# Tries to refresh live config when applicable (`--apply` is kept only as a compatibility flag)"
+                    - text: cc-switch --app claude config common show cc-switch --app claude config common set --snippet
+                    - generic [ref=e582]: "'{\"env\":{\"CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC\":1},\"includeCoAuthoredBy\":false}'"
+                    - text: cc-switch --app claude config common clear
+                    - generic [ref=e583]: "# Backup"
+                    - text: cc-switch config backup
+                    - generic [ref=e584]: "# Create backup (auto-named)"
+                    - text: cc-switch config backup --name my-backup
+                    - generic [ref=e585]: "# Create backup with custom name"
+                    - generic [ref=e586]: "# Restore"
+                    - text: cc-switch config restore
+                    - generic [ref=e587]: "# Interactive: select from backup list"
+                    - text: cc-switch config restore --backup <id>
+                    - generic [ref=e588]: "# Restore specific backup by ID"
+                    - text: cc-switch config restore --file <path>
+                    - generic [ref=e589]: "# Restore from external file"
+                    - generic [ref=e590]: "# Import/Export"
+                    - text: cc-switch config export <path>
+                    - generic [ref=e591]: "# Export to external file"
+                    - text: cc-switch config import <path>
+                    - generic [ref=e592]: "# Import from external file"
+                    - generic [ref=e593]: "# WebDAV sync"
+                    - text: cc-switch config webdav show cc-switch config webdav set --base-url <url> --username <user> --password <password> --enable cc-switch config webdav jianguoyun --username <user> --password <password> cc-switch config webdav check-connection cc-switch config webdav upload cc-switch config webdav download cc-switch config webdav migrate-v1-to-v2 cc-switch config reset
+                    - generic [ref=e594]: "# Reset to default configuration"
+                  - button "Copy" [ref=e596] [cursor=pointer]:
+                    - img [ref=e597]
+                - generic [ref=e600]:
+                  - heading "🌉 Proxy Management" [level=3] [ref=e601]
+                  - 'link "Permalink: 🌉 Proxy Management" [ref=e602] [cursor=pointer]':
+                    - /url: "#-proxy-management"
+                    - img [ref=e603]
+                - paragraph [ref=e605]: Inspect and control the local multi-app proxy used by supported apps.
+                - paragraph [ref=e606]:
+                  - strong [ref=e607]: "Features:"
+                  - text: Persisted enable/disable switch, current route inspection, dashboard telemetry, and foreground serve mode for debugging.
+                - generic [ref=e608]:
+                  - generic [ref=e609]:
+                    - text: cc-switch proxy show
+                    - generic [ref=e610]: "# Show proxy configuration and routes"
+                    - text: cc-switch proxy enable
+                    - generic [ref=e611]: "# Enable the persisted proxy switch"
+                    - text: cc-switch proxy disable
+                    - generic [ref=e612]: "# Disable the persisted proxy switch"
+                    - text: cc-switch proxy serve
+                    - generic [ref=e613]: "# Run the proxy in foreground"
+                  - button "Copy" [ref=e615] [cursor=pointer]:
+                    - img [ref=e616]
+                - generic [ref=e619]:
+                  - heading "🧪 Environment & Local Tools" [level=3] [ref=e620]
+                  - 'link "Permalink: 🧪 Environment & Local Tools" [ref=e621] [cursor=pointer]':
+                    - /url: "#-environment--local-tools"
+                    - img [ref=e622]
+                - paragraph [ref=e624]: Inspect environment conflicts and whether required local CLIs are installed.
+                - generic [ref=e625]:
+                  - generic [ref=e626]:
+                    - text: cc-switch env check
+                    - generic [ref=e627]: "# Check environment conflicts"
+                    - text: cc-switch env list
+                    - generic [ref=e628]: "# List relevant environment variables"
+                    - text: cc-switch env tools
+                    - generic [ref=e629]: "# Check Claude/Codex/Gemini/OpenCode CLIs"
+                  - button "Copy" [ref=e631] [cursor=pointer]:
+                    - img [ref=e632]
+                - generic [ref=e635]:
+                  - heading "🌐 Multi-language Support" [level=3] [ref=e636]
+                  - 'link "Permalink: 🌐 Multi-language Support" [ref=e637] [cursor=pointer]':
+                    - /url: "#-multi-language-support"
+                    - img [ref=e638]
+                - paragraph [ref=e640]: Interactive mode supports English and Chinese, language settings are automatically saved.
+                - list [ref=e641]:
+                  - listitem [ref=e642]: "Default language: English"
+                  - listitem [ref=e643]:
+                    - text: Go to
+                    - code [ref=e644]: ⚙️ Settings
+                    - text: menu to switch language
+                - generic [ref=e645]:
+                  - heading "🔧 Utilities" [level=3] [ref=e646]
+                  - 'link "Permalink: 🔧 Utilities" [ref=e647] [cursor=pointer]':
+                    - /url: "#-utilities"
+                    - img [ref=e648]
+                - paragraph [ref=e650]: Shell completions, environment management, and other utilities.
+                - generic [ref=e651]:
+                  - generic [ref=e652]:
+                    - generic [ref=e653]: "# Shell completions"
+                    - text: cc-switch completions install --activate
+                    - generic [ref=e654]: "# Recommended: install + activate for bash/zsh"
+                    - text: cc-switch completions install
+                    - generic [ref=e655]: "# Conservative: install only, no rc edits"
+                    - text: cc-switch completions status
+                    - generic [ref=e656]: "# Inspect managed completion status"
+                    - text: cc-switch completions uninstall
+                    - generic [ref=e657]: "# Remove managed completion assets"
+                    - text: cc-switch completions bash
+                    - generic [ref=e658]: "# Compatibility raw generator path"
+                    - text: cc-switch completions fish
+                    - generic [ref=e659]: "# Raw generation still works for non-managed shells"
+                    - generic [ref=e660]: "# Environment management"
+                    - text: cc-switch env check
+                    - generic [ref=e661]: "# Check for environment conflicts"
+                    - text: cc-switch env list
+                    - generic [ref=e662]: "# List environment variables"
+                    - generic [ref=e663]: "# Self-update"
+                    - text: cc-switch update
+                    - generic [ref=e664]: "# Update to latest release"
+                    - text: cc-switch update --version vX.Y.Z
+                    - generic [ref=e665]: "# Update to a specific version"
+                  - button "Copy" [ref=e667] [cursor=pointer]:
+                    - img [ref=e668]
+                - paragraph [ref=e671]:
+                  - text: Automated install/activation currently targets
+                  - code [ref=e672]: bash
+                  - text: and
+                  - code [ref=e673]: zsh
+                  - text: only. Other shells remain available through the raw generator path, for example
+                  - code [ref=e674]: cc-switch completions fish
+                  - text: .
+                - separator [ref=e675]
+                - generic [ref=e676]:
+                  - heading "🏗️ Architecture" [level=2] [ref=e677]
+                  - 'link "Permalink: 🏗️ Architecture" [ref=e678] [cursor=pointer]':
+                    - /url: "#️-architecture"
+                    - img [ref=e679]
+                - generic [ref=e681]:
+                  - heading "Core Design" [level=3] [ref=e682]
+                  - 'link "Permalink: Core Design" [ref=e683] [cursor=pointer]':
+                    - /url: "#core-design"
+                    - img [ref=e684]
+                - list [ref=e686]:
+                  - listitem [ref=e687]:
+                    - strong [ref=e688]: SQLite-backed state
+                    - text: ": Core data lives in"
+                    - code [ref=e689]: ~/.cc-switch/cc-switch.db
+                    - text: by default (or under
+                    - code [ref=e690]: $CC_SWITCH_CONFIG_DIR/
+                    - text: when set); legacy
+                    - code [ref=e691]: config.json
+                    - text: is kept only for older import and migration paths
+                  - listitem [ref=e692]:
+                    - strong [ref=e693]: Skills SSOT
+                    - text: ": Skill source files live in"
+                    - code [ref=e694]: ~/.cc-switch/skills/
+                    - text: by default (or under
+                    - code [ref=e695]: $CC_SWITCH_CONFIG_DIR/skills/
+                    - text: when set), while install state and app enablement stay in the database
+                  - listitem [ref=e696]:
+                    - strong [ref=e697]: Safe Live Sync (Default)
+                    - text: ": Skip writing live files for apps that haven't been initialized yet (prevents creating"
+                    - code [ref=e698]: ~/.claude
+                    - text: ","
+                    - code [ref=e699]: ~/.codex
+                    - text: ","
+                    - code [ref=e700]: ~/.gemini
+                    - text: ","
+                    - code [ref=e701]: ~/.config/opencode
+                    - text: ", or"
+                    - code [ref=e702]: ~/.openclaw
+                    - text: unexpectedly)
+                  - listitem [ref=e703]:
+                    - strong [ref=e704]: Atomic Writes
+                    - text: ": Temp file + rename pattern prevents corruption"
+                  - listitem [ref=e705]:
+                    - strong [ref=e706]: Service Layer Reuse
+                    - text: ": 100% reused from original GUI version"
+                  - listitem [ref=e707]:
+                    - strong [ref=e708]: Concurrency Safe
+                    - text: ": RwLock with scoped guards"
+                - generic [ref=e709]:
+                  - heading "Configuration Files" [level=3] [ref=e710]
+                  - 'link "Permalink: Configuration Files" [ref=e711] [cursor=pointer]':
+                    - /url: "#configuration-files"
+                    - img [ref=e712]
+                - paragraph [ref=e714]:
+                  - strong [ref=e715]: CC-Switch Storage
+                  - text: "(default:"
+                  - code [ref=e716]: ~/.cc-switch
+                  - text: ", override:"
+                  - code [ref=e717]: CC_SWITCH_CONFIG_DIR
+                  - text: "):"
+                - list [ref=e718]:
+                  - listitem [ref=e719]:
+                    - code [ref=e720]: ~/.cc-switch/cc-switch.db
+                    - text: "- Main database for providers, MCP, prompts, and app state"
+                  - listitem [ref=e721]:
+                    - code [ref=e722]: ~/.cc-switch/settings.json
+                    - text: "- Settings"
+                  - listitem [ref=e723]:
+                    - code [ref=e724]: ~/.cc-switch/skills/
+                    - text: "- Installed skill sources (SSOT)"
+                  - listitem [ref=e725]:
+                    - code [ref=e726]: ~/.cc-switch/backups/
+                    - text: "- Auto-rotation (keep 10)"
+                  - listitem [ref=e727]:
+                    - code [ref=e728]: ~/.cc-switch/config.json
+                    - text: "- Legacy JSON kept for compatibility and import flows"
+                - paragraph [ref=e729]:
+                  - text: When
+                  - code [ref=e730]: CC_SWITCH_CONFIG_DIR
+                  - text: is set, CC-Switch uses that directory as its config root; existing data under
+                  - code [ref=e731]: ~/.cc-switch
+                  - text: is not migrated automatically.
+                - paragraph [ref=e732]:
+                  - strong [ref=e733]: "Live Configs:"
+                - list [ref=e734]:
+                  - listitem [ref=e735]:
+                    - text: "Claude:"
+                    - code [ref=e736]: ~/.claude/settings.json
+                    - text: (provider/common config),
+                    - code [ref=e737]: ~/.claude.json
+                    - text: (MCP),
+                    - code [ref=e738]: ~/.claude/CLAUDE.md
+                    - text: (prompts)
+                  - listitem [ref=e739]:
+                    - text: "Codex:"
+                    - code [ref=e740]: ~/.codex/auth.json
+                    - text: (auth state),
+                    - code [ref=e741]: ~/.codex/config.toml
+                    - text: (provider/common config + MCP),
+                    - code [ref=e742]: ~/.codex/AGENTS.md
+                    - text: (prompts)
+                  - listitem [ref=e743]:
+                    - text: "Gemini:"
+                    - code [ref=e744]: ~/.gemini/.env
+                    - text: (provider env),
+                    - code [ref=e745]: ~/.gemini/settings.json
+                    - text: (settings + MCP),
+                    - code [ref=e746]: ~/.gemini/GEMINI.md
+                    - text: (prompts)
+                  - listitem [ref=e747]:
+                    - text: "OpenCode:"
+                    - code [ref=e748]: ~/.config/opencode/opencode.json
+                    - text: (providers + MCP + runtime config),
+                    - code [ref=e749]: ~/.config/opencode/AGENTS.md
+                    - text: (prompts)
+                  - listitem [ref=e750]:
+                    - text: "OpenClaw:"
+                    - code [ref=e751]: ~/.openclaw/openclaw.json
+                    - text: (providers + env/tools/agents defaults),
+                    - code [ref=e752]: ~/.openclaw/AGENTS.md
+                    - text: (prompts)
+                - separator [ref=e753]
+                - generic [ref=e754]:
+                  - heading "❓ FAQ (Frequently Asked Questions)" [level=2] [ref=e755]
+                  - 'link "Permalink: ❓ FAQ (Frequently Asked Questions)" [ref=e756] [cursor=pointer]':
+                    - /url: "#-faq-frequently-asked-questions"
+                    - img [ref=e757]
+                - group [ref=e759]:
+                  - generic "Why doesn't my configuration take effect after switching providers?" [ref=e760] [cursor=pointer]
+                - group [ref=e761]:
+                  - generic "Which apps are supported?" [ref=e762] [cursor=pointer]
+                - group [ref=e763]:
+                  - generic "How do I report bugs or request features?" [ref=e764] [cursor=pointer]
+                - separator [ref=e765]
+                - generic [ref=e766]:
+                  - heading "🛠️ Development" [level=2] [ref=e767]
+                  - 'link "Permalink: 🛠️ Development" [ref=e768] [cursor=pointer]':
+                    - /url: "#️-development"
+                    - img [ref=e769]
+                - generic [ref=e771]:
+                  - heading "Requirements" [level=3] [ref=e772]
+                  - 'link "Permalink: Requirements" [ref=e773] [cursor=pointer]':
+                    - /url: "#requirements"
+                    - img [ref=e774]
+                - list [ref=e776]:
+                  - listitem [ref=e777]:
+                    - strong [ref=e778]: Rust
+                    - text: ": 1.85+ ("
+                    - link "rustup" [ref=e779] [cursor=pointer]:
+                      - /url: https://rustup.rs/
+                    - text: )
+                  - listitem [ref=e780]:
+                    - strong [ref=e781]: Cargo
+                    - text: ": Bundled with Rust"
+                - generic [ref=e782]:
+                  - heading "Commands" [level=3] [ref=e783]
+                  - 'link "Permalink: Commands" [ref=e784] [cursor=pointer]':
+                    - /url: "#commands"
+                    - img [ref=e785]
+                - generic [ref=e787]:
+                  - generic [ref=e788]:
+                    - text: cd src-tauri cargo run
+                    - generic [ref=e789]: "# Development mode"
+                    - text: cargo run -- provider list
+                    - generic [ref=e790]: "# Run specific command"
+                    - text: cargo build --release
+                    - generic [ref=e791]: "# Build release"
+                    - text: cargo fmt
+                    - generic [ref=e792]: "# Format code"
+                    - text: cargo clippy
+                    - generic [ref=e793]: "# Lint code"
+                    - text: cargo test
+                    - generic [ref=e794]: "# Run tests"
+                  - button "Copy" [ref=e796] [cursor=pointer]:
+                    - img [ref=e797]
+                - generic [ref=e800]:
+                  - heading "Code Structure" [level=3] [ref=e801]
+                  - 'link "Permalink: Code Structure" [ref=e802] [cursor=pointer]':
+                    - /url: "#code-structure"
+                    - img [ref=e803]
+                - generic [ref=e805]:
+                  - code [ref=e807]: "src-tauri/src/ ├── cli/ │ ├── commands/ # CLI subcommands (provider, mcp, prompts, skills, proxy, env, ...) │ ├── tui/ # Interactive TUI mode (ratatui) │ ├── interactive/ # Interactive entrypoint / TTY gate │ └── ui/ # UI utilities (tables, colors) ├── services/ # Business logic (provider, mcp, prompt, webdav, ...) ├── database/ # SQLite storage, migrations, backup ├── main.rs # CLI entry point └── ... # App-specific configs, proxy, error handling"
+                  - button "Copy" [ref=e809] [cursor=pointer]:
+                    - img [ref=e810]
+                - generic [ref=e813]:
+                  - heading "🤝 Contributing" [level=2] [ref=e814]
+                  - 'link "Permalink: 🤝 Contributing" [ref=e815] [cursor=pointer]':
+                    - /url: "#-contributing"
+                    - img [ref=e816]
+                - paragraph [ref=e818]: Contributions welcome! This fork focuses on CLI functionality.
+                - paragraph [ref=e819]:
+                  - strong [ref=e820]: "Before submitting PRs:"
+                - list [ref=e821]:
+                  - listitem [ref=e822]:
+                    - text: "✅ Pass format check:"
+                    - code [ref=e823]: cargo fmt --check
+                  - listitem [ref=e824]:
+                    - text: "✅ Pass linter:"
+                    - code [ref=e825]: cargo clippy
+                  - listitem [ref=e826]:
+                    - text: "✅ Pass tests:"
+                    - code [ref=e827]: cargo test
+                  - listitem [ref=e828]: 💡 Open an issue for discussion first
+                - separator [ref=e829]
+                - generic [ref=e830]:
+                  - heading "📜 License" [level=2] [ref=e831]
+                  - 'link "Permalink: 📜 License" [ref=e832] [cursor=pointer]':
+                    - /url: "#-license"
+                    - img [ref=e833]
+                - list [ref=e835]:
+                  - listitem [ref=e836]: "MIT © Original Author: Jason Young"
+                  - listitem [ref=e837]: "CLI Fork Maintainer: saladday"
+  - alert [ref=e841]

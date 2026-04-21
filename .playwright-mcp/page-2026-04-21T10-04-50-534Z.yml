@@ -1,0 +1,567 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-DZ
+      - link "Accessibility feedback" [ref=e4] [cursor=pointer]
+  - generic [ref=e9]:
+    - search [ref=e10]:
+      - generic [ref=e13]:
+        - link "Go to Google Home" [ref=e14] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&ictx=0&sa=X&ved=0ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQpYkNCAs
+          - img "Go to Google Home" [ref=e15]
+        - generic [ref=e20]:
+          - combobox "Search" [ref=e23]: Claude Code switch between API providers mid session without restart Claude Code switch between API providers mid session without restart
+          - generic [ref=e24]:
+            - button "Clear" [ref=e26] [cursor=pointer]:
+              - img [ref=e28]
+            - generic [ref=e31]:
+              - button "Search by voice" [ref=e32] [cursor=pointer]:
+                - img [ref=e33]
+              - button "Search by image" [ref=e35] [cursor=pointer]:
+                - img [ref=e36]
+        - button "Search" [ref=e38] [cursor=pointer]:
+          - img [ref=e41]
+    - generic [ref=e44]:
+      - button "Search Labs" [ref=e46] [cursor=pointer]:
+        - img [ref=e47]
+      - button "Google apps" [ref=e50] [cursor=pointer]:
+        - img [ref=e51]
+      - 'button "Google Account: Islam Amara (islamamara2006@gmail.com)" [ref=e55] [cursor=pointer]':
+        - img [ref=e56]
+  - generic [ref=e58]:
+    - navigation [ref=e64]:
+      - generic [ref=e70]:
+        - list [ref=e71]:
+          - listitem [ref=e72]:
+            - link "AI Mode" [ref=e75] [cursor=pointer]:
+              - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&udm=50&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpmAsnXCN5UBx17opt8eaTX3SqAIL28VlYC3Yskfs1J1_MOZ8z2UP9iQu3u2P_h8dIPe9cZdPSJ5mitjtpYxMhfO4H6KOesCwu1gTk5YfmV1lXRdxIU0dgoDpD9CFsI2ybh19YTrNFSbQu0DLGB2e-tkFLAsGmwzUhrdDr3azTF7EelKJQWUmBFUoi_npxRSfNeTRzGg&aep=1&ntc=1&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ2J8OegQIFBAI
+              - generic [ref=e78]: AI Mode
+          - listitem [ref=e79]:
+            - link "All" [disabled] [ref=e80]:
+              - generic [ref=e82]: All
+          - listitem [ref=e83]:
+            - link "Videos" [ref=e84] [cursor=pointer]:
+              - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&udm=7&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpmAsnXCN5UBx17opt8eaTX3SqAIL28VlYC3Yskfs1J1_MOZ8z2UP9iQu3u2P_h8dIPe9cZdPSJ5mitjtpYxMhfO4H6KOesCwu1gTk5YfmV1lXRdxIU0dgoDpD9CFsI2ybh19YTrNFSbQu0DLGB2e-tkFLAsGmwzUhrdDr3azTF7EelKJQWUmBFUoi_npxRSfNeTRzGg&q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQtKgLegQIGRAB
+              - generic [ref=e86]: Videos
+          - listitem [ref=e87]:
+            - link "Forums" [ref=e88] [cursor=pointer]:
+              - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&udm=18&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpmAsnXCN5UBx17opt8eaTX3SqAIL28VlYC3Yskfs1J1_MOZ8z2UP9iQu3u2P_h8dIPe9cZdPSJ5mitjtpYxMhfO4H6KOesCwu1gTk5YfmV1lXRdxIU0dgoDpD9CFsI2ybh19YTrNFSbQu0DLGB2e-tkFLAsGmwzUhrdDr3azTF7EelKJQWUmBFUoi_npxRSfNeTRzGg&q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQs6gLegQIGBAB
+              - generic [ref=e90]: Forums
+          - listitem [ref=e91]:
+            - link "Short videos" [ref=e92] [cursor=pointer]:
+              - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&udm=39&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpmAsnXCN5UBx17opt8eaTX3SqAIL28VlYC3Yskfs1J1_MOZ8z2UP9iQu3u2P_h8dIPe9cZdPSJ5mitjtpYxMhfO4H6KOesCwu1gTk5YfmV1lXRdxIU0dgoDpD9CFsI2ybh19YTrNFSbQu0DLGB2e-tkFLAsGmwzUhrdDr3azTF7EelKJQWUmBFUoi_npxRSfNeTRzGg&q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQs6gLegQIFhAB
+              - generic [ref=e94]: Short videos
+          - listitem [ref=e95]:
+            - link "Images" [ref=e96] [cursor=pointer]:
+              - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpmAsnXCN5UBx17opt8eaTX3SqAIL28VlYC3Yskfs1J1_MOZ8z2UP9iQu3u2P_h8dIPe9cZdPSJ5mitjtpYxMhfO4H6KOesCwu1gTk5YfmV1lXRdxIU0dgoDpD9CFsI2ybh19YTrNFSbQu0DLGB2e-tkFLAsGmwzUhrdDr3azTF7EelKJQWUmBFUoi_npxRSfNeTRzGg&q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQtKgLegQIGxAB
+              - generic [ref=e98]: Images
+          - listitem [ref=e99]:
+            - link "News" [ref=e100] [cursor=pointer]:
+              - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&q=Claude+Code+switch+between+API+providers+mid+session+without+restart&tbm=nws&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpmAsnXCN5UBx17opt8eaTX3SqAIL28VlYC3Yskfs1J1_MOZ8z2UP9iQu3u2P_h8dIPe9cZdPSJ5mitjtpYxMhfO4H6KOesCwu1gTk5YfmV1lXRdxIU0dgoDpD9CFsI2ybh19YTrNFSbQu0DLGB2e-tkFLAsGmwzUhrdDr3azTF7EelKJQWUmBFUoi_npxRSfNeTRzGg&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ0pQJegQIFxAB
+              - generic [ref=e102]: News
+          - listitem [ref=e103]:
+            - button "More filters" [ref=e104] [cursor=pointer]:
+              - generic "More filters" [ref=e105]:
+                - generic [ref=e106]:
+                  - generic [ref=e107]: More
+                  - img [ref=e109]
+        - button "Tools" [ref=e112] [cursor=pointer]:
+          - generic [ref=e114]:
+            - generic [ref=e115]: Tools
+            - img [ref=e117]
+    - heading "Search Results" [level=1] [ref=e119]
+    - generic [ref=e124]:
+      - generic [ref=e143]:
+        - heading "Searching Thinking a little longer" [level=2] [ref=e147]:
+          - generic [ref=e148]:
+            - generic [ref=e150]: Searching
+            - generic [ref=e160]: Thinking a little longer
+        - progressbar [ref=e162]
+      - main [ref=e204]:
+        - generic [ref=e208]:
+          - generic [ref=e212]:
+            - generic [ref=e214]:
+              - heading "Videos" [level=2] [ref=e215]
+              - button "About this result" [ref=e216] [cursor=pointer]:
+                - img [ref=e219]
+            - generic [ref=e222]:
+              - generic [ref=e227]:
+                - generic [ref=e228]:
+                  - link "I built a terminal that wont kill your Claude Code sessions ... Reddit avieecs Jan 22, 2026" [ref=e230] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/ClaudeAI/comments/1qk7ggd/i_built_a_terminal_that_wont_kill_your_claude/
+                    - heading "I built a terminal that wont kill your Claude Code sessions ... Reddit avieecs Jan 22, 2026" [level=3] [ref=e231]:
+                      - generic [ref=e234]: I built a terminal that wont kill your Claude Code sessions ...
+                      - generic [ref=e236]:
+                        - generic [ref=e237]:
+                          - text: Reddit
+                          - generic [ref=e238]: · avieecs
+                        - generic [ref=e239]: Jan 22, 2026
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: Reddit
+                            - generic: · avieecs
+                      - button "About this result" [ref=e240] [cursor=pointer]:
+                        - img [ref=e243]
+                - link "I built a terminal that wont kill your Claude Code sessions ... by avieecs on Reddit. Play on Reddit. 0:36" [ref=e245] [cursor=pointer]:
+                  - /url: https://www.reddit.com/r/ClaudeAI/comments/1qk7ggd/i_built_a_terminal_that_wont_kill_your_claude/
+                  - generic [ref=e246]:
+                    - img [ref=e249]
+                    - generic [ref=e253]: 0:36
+              - generic [ref=e259]:
+                - generic [ref=e260]:
+                  - generic [ref=e261]:
+                    - link "Claude Code Just Dropped Routines. 24/7 Agents. YouTube Nate Herk | AI Automation 6 days ago" [ref=e263] [cursor=pointer]:
+                      - /url: https://www.youtube.com/watch?v=ehg4fhydTgs&vl=en
+                      - heading "Claude Code Just Dropped Routines. 24/7 Agents. YouTube Nate Herk | AI Automation 6 days ago" [level=3] [ref=e264]:
+                        - generic [ref=e267]: Claude Code Just Dropped Routines. 24/7 Agents.
+                        - generic [ref=e269]:
+                          - generic [ref=e270]:
+                            - text: YouTube
+                            - generic [ref=e271]: · Nate Herk | AI Automation
+                          - generic [ref=e272]: 6 days ago
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - text: YouTube
+                              - generic: · Nate Herk | AI Automation
+                        - button "About this result" [ref=e273] [cursor=pointer]:
+                          - img [ref=e276]
+                  - button "Claude Code Just Dropped Routines. 24/7 Agents. by Nate Herk | AI Automation on YouTube. Play on Google. 16:28" [ref=e278] [cursor=pointer]:
+                    - generic [ref=e279]:
+                      - img [ref=e285]
+                      - generic [ref=e288]:
+                        - generic [ref=e289]: 16:28
+                        - img [ref=e292]
+                - button "8 key moments in this video" [ref=e298] [cursor=pointer]:
+                  - generic [ref=e307]:
+                    - generic [ref=e310]: 8 key moments in this video
+                    - img [ref=e312]
+              - generic [ref=e318]:
+                - generic [ref=e319]:
+                  - link "I was mid-build and hit this. API Error 500. Internal server error ... Instagram Ajay Yadav 5 days ago" [ref=e321] [cursor=pointer]:
+                    - /url: https://www.instagram.com/reel/DXLE6mlklDz/
+                    - heading "I was mid-build and hit this. API Error 500. Internal server error ... Instagram Ajay Yadav 5 days ago" [level=3] [ref=e322]:
+                      - generic [ref=e325]: I was mid-build and hit this. API Error 500. Internal server error ...
+                      - generic [ref=e327]:
+                        - generic [ref=e328]:
+                          - text: Instagram
+                          - generic [ref=e329]: · Ajay Yadav
+                        - generic [ref=e330]: 5 days ago
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: Instagram
+                            - generic: · Ajay Yadav
+                      - button "About this result" [ref=e331] [cursor=pointer]:
+                        - img [ref=e334]
+                - link "I was mid-build and hit this. API Error 500. Internal server error ... by Ajay Yadav on Instagram. Play on Instagram. 0:10" [ref=e336] [cursor=pointer]:
+                  - /url: https://www.instagram.com/reel/DXLE6mlklDz/
+                  - generic [ref=e337]:
+                    - img [ref=e340]
+                    - generic [ref=e344]: 0:10
+            - link "View all videos" [ref=e347] [cursor=pointer]:
+              - /url: /search?sca_esv=a3d7087c6650fbd0&udm=7&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8ccDKAJ6BAgfEAQ
+              - separator [ref=e348]
+              - generic [ref=e349]:
+                - generic [ref=e350]: View all
+                - img [ref=e352]
+          - generic [ref=e358]:
+            - heading "Discussions and forums" [level=2] [ref=e360]
+            - generic [ref=e361]:
+              - generic [ref=e364]:
+                - generic [ref=e366] [cursor=pointer]:
+                  - generic [ref=e369]:
+                    - link "How to switch modesl within same session in Claude Code on the web? Reddit · r/ClaudeAI · 3 comments · 5 months ago" [ref=e370]:
+                      - /url: https://www.reddit.com/r/ClaudeAI/comments/1ou9xy8/how_to_switch_modesl_within_same_session_in/
+                      - generic [ref=e371]:
+                        - heading "How to switch modesl within same session in Claude Code on the web?" [level=3] [ref=e372]:
+                          - link "How to switch modesl within same session in Claude Code on the web?" [ref=e373]
+                        - generic [ref=e380]:
+                          - generic [ref=e381]: Reddit ·
+                          - generic [ref=e383]:
+                            - generic [ref=e384]:
+                              - generic [ref=e385]: r/ClaudeAI
+                              - generic [ref=e386]:
+                                - generic [ref=e387]: ·
+                                - generic [ref=e388]: 3 comments
+                            - generic [ref=e389]:
+                              - generic [ref=e390]: ·
+                              - generic [ref=e391]: 5 months ago
+                    - generic [ref=e397]:
+                      - generic [ref=e401]: ·
+                      - button "About this result" [ref=e406]:
+                        - img [ref=e409]
+                  - button "How to switch modesl within same session in Claude Code on the web? Reddit · r/ClaudeAI · 3 comments · 5 months ago" [expanded] [ref=e411]:
+                    - img [ref=e414]
+                - list [ref=e423]:
+                  - listitem [ref=e424]:
+                    - generic [ref=e428]:
+                      - link "It seems you can only set the model at time of creating the session with no ability to switch it during the session. More discussions on How to switch modesl within same session in Claude Code on the web?":
+                        - /url: https://www.reddit.com/r/ClaudeAI/comments/1ou9xy8/how_to_switch_modesl_within_same_session_in/
+                      - generic [ref=e430]:
+                        - text: It seems you can only set the model at time of creating the session with no ability to switch it during the session.
+                        - link [ref=e431] [cursor=pointer]:
+                          - /url: https://www.reddit.com/r/ClaudeAI/comments/1ou9xy8/how_to_switch_modesl_within_same_session_in/
+                          - generic [ref=e432]: More
+                          - img [ref=e434]
+              - generic [ref=e440] [cursor=pointer]:
+                - generic [ref=e443]:
+                  - link "Enable Prompt Caching for Claude Code Provider (Persistent Session ... GitHub · 1 month ago" [ref=e444]:
+                    - /url: https://github.com/cline/cline/discussions/9892
+                    - generic [ref=e445]:
+                      - heading "Enable Prompt Caching for Claude Code Provider (Persistent Session ..." [level=3] [ref=e446]:
+                        - link "Enable Prompt Caching for Claude Code Provider (Persistent Session ..." [ref=e447]
+                      - generic [ref=e454]:
+                        - generic [ref=e455]: GitHub ·
+                        - generic [ref=e459]: 1 month ago
+                  - generic [ref=e465]:
+                    - generic [ref=e469]: ·
+                    - button "About this result" [ref=e474]:
+                      - img [ref=e477]
+                - button "Enable Prompt Caching for Claude Code Provider (Persistent Session ... GitHub · 1 month ago" [ref=e479]:
+                  - img [ref=e482]
+              - generic [ref=e488] [cursor=pointer]:
+                - generic [ref=e491]:
+                  - link "Transitioning from Claude Code to Codex - Friends of the Crustacean 🦞🤝 Answer Overflow · 1 month ago" [ref=e492]:
+                    - /url: https://www.answeroverflow.com/m/1474952340854276186
+                    - generic [ref=e493]:
+                      - heading "Transitioning from Claude Code to Codex - Friends of the Crustacean 🦞🤝" [level=3] [ref=e494]:
+                        - link "Transitioning from Claude Code to Codex - Friends of the Crustacean 🦞🤝" [ref=e495]
+                      - generic [ref=e502]:
+                        - generic [ref=e503]: Answer Overflow ·
+                        - generic [ref=e507]: 1 month ago
+                  - generic [ref=e513]:
+                    - generic [ref=e517]: ·
+                    - button "About this result" [ref=e522]:
+                      - img [ref=e525]
+                - button "Transitioning from Claude Code to Codex - Friends of the Crustacean 🦞🤝 Answer Overflow · 1 month ago" [ref=e527]:
+                  - img [ref=e530]
+              - link "See more discussions" [ref=e533] [cursor=pointer]:
+                - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&udm=18&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8poLegQIGhAE
+                - separator [ref=e534]
+                - generic [ref=e535]:
+                  - generic [ref=e536]: See more
+                  - img [ref=e538]
+          - generic [ref=e542]:
+            - heading "Web results" [level=2] [ref=e543]
+            - generic [ref=e544]:
+              - generic [ref=e547]:
+                - link "[FEATURE] Persistent session context across model ... GitHub https://github.com › anthropics › claude-code › issues" [ref=e549] [cursor=pointer]:
+                  - /url: https://github.com/anthropics/claude-code/issues/46423
+                  - heading "[FEATURE] Persistent session context across model ..." [level=3] [ref=e550]
+                  - generic [ref=e555]:
+                    - generic [ref=e557]: GitHub
+                    - generic [ref=e559]: https://github.com › anthropics › claude-code › issues
+                - button "About this result" [ref=e560] [cursor=pointer]:
+                  - img [ref=e563]
+              - generic [ref=e566]:
+                - generic [ref=e567]: Apr 10, 2026 —
+                - generic [ref=e568]:
+                  - text: Users on multi-
+                  - emphasis [ref=e569]: provider
+                  - text: setups (cost optimization, model routing, A/B testing) cannot
+                  - emphasis [ref=e570]: switch
+                  - text: models
+                  - emphasis [ref=e571]: mid
+                  - text: "-"
+                  - emphasis [ref=e572]: session without
+                  - text: losing all context. This ...
+                - link "Read more" [ref=e573] [cursor=pointer]:
+                  - /url: https://github.com/anthropics/claude-code/issues/46423#:~:text=Users%20on%20multi%2Dprovider%20setups%20(cost,This%20forces%20artificial%20workflow%20constraints%3A
+          - generic [ref=e577]:
+            - generic [ref=e580]:
+              - link "Choose a permission mode - Claude Code Docs claude.com https://code.claude.com › docs › permission-modes" [ref=e582] [cursor=pointer]:
+                - /url: https://code.claude.com/docs/en/permission-modes
+                - heading "Choose a permission mode - Claude Code Docs" [level=3] [ref=e583]
+                - generic [ref=e588]:
+                  - generic [ref=e590]: claude.com
+                  - generic [ref=e592]: https://code.claude.com › docs › permission-modes
+              - button "About this result" [ref=e593] [cursor=pointer]:
+                - img [ref=e596]
+            - generic [ref=e599]:
+              - generic [ref=e600]:
+                - text: You can
+                - emphasis [ref=e601]: switch
+                - text: modes
+                - emphasis [ref=e602]: mid
+                - text: "-"
+                - emphasis [ref=e603]: session
+                - text: ", at startup, or as a persistent default. The mode is set through these controls, not by asking"
+                - emphasis [ref=e604]: Claude
+                - text: in chat. Select your ...
+              - link "Read more" [ref=e605] [cursor=pointer]:
+                - /url: https://code.claude.com/docs/en/permission-modes#:~:text=You%20can%20switch%20modes%20mid%2Dsession%2C,see%20how%20to%20change%20it.
+          - generic [ref=e609]:
+            - generic [ref=e612]:
+              - 'link "Claude Code usage limit hack: Never hit rate limits again ... Reddit · r/ClaudeAI 20+ comments · 4 months ago" [ref=e614] [cursor=pointer]':
+                - /url: https://www.reddit.com/r/ClaudeAI/comments/1p5tzk9/claude_code_usage_limit_hack_never_hit_rate/
+                - 'heading "Claude Code usage limit hack: Never hit rate limits again ..." [level=3] [ref=e615]'
+                - generic [ref=e620]:
+                  - generic [ref=e622]: Reddit · r/ClaudeAI
+                  - generic [ref=e624]: 20+ comments · 4 months ago
+              - button "About this result" [ref=e625] [cursor=pointer]:
+                - img [ref=e628]
+            - generic [ref=e631]:
+              - generic [ref=e632]:
+                - text: Manually
+                - emphasis [ref=e633]: switching between API providers
+                - text: and
+                - emphasis [ref=e634]: Claude
+                - text: subscription plans requires logging out and into my
+                - emphasis [ref=e635]: Claude
+                - text: subscription
+                - emphasis [ref=e636]: from Claude code
+                - text: ...
+              - link "Read more" [ref=e637] [cursor=pointer]:
+                - /url: https://www.reddit.com/r/ClaudeAI/comments/1p5tzk9/claude_code_usage_limit_hack_never_hit_rate/#:~:text=Manually%20switching%20between%20API%20providers,the%20first%20time%20setup%20screens.
+            - generic [ref=e640]:
+              - generic [ref=e641]:
+                - link "hot-swap backends in Claude Code without touching config" [ref=e644] [cursor=pointer]:
+                  - /url: https://www.reddit.com/r/ZaiGLM/comments/1qva84n/anyclaude_hotswap_backends_in_claude_code_without/
+                  - generic [ref=e645]:
+                    - text: hot-
+                    - emphasis [ref=e646]: swap
+                    - text: backends in
+                    - emphasis [ref=e647]: Claude Code without
+                    - text: touching config
+                - generic [ref=e649]: 10 posts
+                - generic [ref=e651]: Feb 4, 2026
+              - generic [ref=e652]:
+                - link "How to switch modesl within same session in Claude ..." [ref=e655] [cursor=pointer]:
+                  - /url: https://www.reddit.com/r/ClaudeAI/comments/1ou9xy8/how_to_switch_modesl_within_same_session_in/
+                  - generic [ref=e656]:
+                    - text: How
+                    - emphasis [ref=e657]: to switch
+                    - text: modesl within same
+                    - emphasis [ref=e658]: session
+                    - text: in
+                    - emphasis [ref=e659]: Claude
+                    - text: ...
+                - generic [ref=e661]: 3 posts
+                - generic [ref=e663]: Nov 11, 2025
+              - link "More results from www.reddit.com" [ref=e667] [cursor=pointer]:
+                - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart+site:www.reddit.com&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQrQIoAnoECDgQAw
+          - generic [ref=e671]:
+            - generic [ref=e674]:
+              - link "[FEATURE] Support auth fallback when primary provider ... GitHub https://github.com › anthropics › claude-code › issues" [ref=e676] [cursor=pointer]:
+                - /url: https://github.com/anthropics/claude-code/issues/46848
+                - heading "[FEATURE] Support auth fallback when primary provider ..." [level=3] [ref=e677]
+                - generic [ref=e682]:
+                  - generic [ref=e684]: GitHub
+                  - generic [ref=e686]: https://github.com › anthropics › claude-code › issues
+              - button "About this result" [ref=e687] [cursor=pointer]:
+                - img [ref=e690]
+            - generic [ref=e693]:
+              - generic [ref=e694]: Apr 11, 2026 —
+              - generic [ref=e695]:
+                - text: On 429 from primary auth,
+                - emphasis [ref=e696]: automatically switch to fallback mid-session
+                - text: ; No restart needed — conversation context preserved. Current workaround ...
+              - link "Read more" [ref=e697] [cursor=pointer]:
+                - /url: https://github.com/anthropics/claude-code/issues/46848#:~:text=On%20429%20from%20primary%20auth%2C,Current%20workaround%3A
+          - generic [ref=e701]:
+            - generic [ref=e704]:
+              - link "Models, usage, and limits in Claude Code Claude Help Center https://support.claude.com › ... › Launch guides" [ref=e706] [cursor=pointer]:
+                - /url: https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code
+                - heading "Models, usage, and limits in Claude Code" [level=3] [ref=e707]
+                - generic [ref=e712]:
+                  - generic [ref=e714]: Claude Help Center
+                  - generic [ref=e716]: https://support.claude.com › ... › Launch guides
+              - button "About this result" [ref=e717] [cursor=pointer]:
+                - img [ref=e720]
+            - generic [ref=e723]:
+              - generic [ref=e724]:
+                - text: Haiku is the fastest and cheapest option, well suited
+                - emphasis [ref=e725]: to
+                - text: quick lookups, simple edits, or high-volume scripted runs. You can
+                - emphasis [ref=e726]: change
+                - text: models
+                - emphasis [ref=e727]: mid
+                - text: "-"
+                - emphasis [ref=e728]: session without
+                - text: ...
+              - link "Read more" [ref=e729] [cursor=pointer]:
+                - /url: https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code#:~:text=Haiku%20is%20the%20fastest%20and,mid%2Dsession%20without%20losing%20your%20conversation.
+          - generic [ref=e733]:
+            - generic [ref=e736]:
+              - link "CCS - Claude Code Switch | Multi-Account Switching for ... kaitran.ca https://ccs.kaitran.ca" [ref=e738] [cursor=pointer]:
+                - /url: https://ccs.kaitran.ca/
+                - heading "CCS - Claude Code Switch | Multi-Account Switching for ..." [level=3] [ref=e739]
+                - generic [ref=e744]:
+                  - generic [ref=e746]: kaitran.ca
+                  - generic [ref=e748]: https://ccs.kaitran.ca
+              - button "About this result" [ref=e749] [cursor=pointer]:
+                - img [ref=e752]
+            - generic [ref=e755]:
+              - generic [ref=e756]:
+                - text: Parallel Workflow Execution. Run
+                - emphasis [ref=e757]: Claude
+                - text: and GLM simultaneously with ccs in parallel. Never hit
+                - emphasis [ref=e758]: session
+                - text: limits
+                - emphasis [ref=e759]: mid
+                - text: "-work. Flow state preserved."
+              - link "Read more" [ref=e760] [cursor=pointer]:
+                - /url: https://ccs.kaitran.ca/#:~:text=Parallel%20Workflow%20Execution,limits%20mid%2Dwork.%20Flow%20state%20preserved.
+          - generic [ref=e764]:
+            - generic [ref=e767]:
+              - link "Routes Claude Code requests to different models. Facebook · Md Ismail Sojal 20+ reactions · 2 weeks ago" [ref=e769] [cursor=pointer]:
+                - /url: https://www.facebook.com/0xSojalSec/posts/routes-claude-code-requests-to-different-models-mid-session-customize-everything/1484882223166176/
+                - heading "Routes Claude Code requests to different models." [level=3] [ref=e770]
+                - generic [ref=e775]:
+                  - generic [ref=e777]: Facebook · Md Ismail Sojal
+                  - generic [ref=e779]: 20+ reactions · 2 weeks ago
+              - button "About this result" [ref=e780] [cursor=pointer]:
+                - img [ref=e783]
+            - generic [ref=e786]:
+              - generic [ref=e787]:
+                - text: Routes
+                - emphasis [ref=e788]: Claude Code
+                - text: requests
+                - emphasis [ref=e789]: to
+                - text: different models. -
+                - emphasis [ref=e790]: mid
+                - text: "-"
+                - emphasis [ref=e791]: session
+                - text: ", customize everything. - Command-based model"
+                - emphasis [ref=e792]: switching
+                - text: "- Multi-"
+                - emphasis [ref=e793]: provider
+                - text: support - ...
+              - link "Read more" [ref=e794] [cursor=pointer]:
+                - /url: https://www.facebook.com/0xSojalSec/posts/routes-claude-code-requests-to-different-models-mid-session-customize-everything/1484882223166176/#:~:text=Routes%20Claude%20Code%20requests%20to,models%20instantly%2C%20or%20run%20locally.
+          - generic [ref=e798]:
+            - generic [ref=e801]:
+              - link "Claude Code Auto Mode actually explained | by Marco Kotrotsos Medium · Marco Kotrotsos 10+ likes · 3 weeks ago" [ref=e803] [cursor=pointer]:
+                - /url: https://kotrotsos.medium.com/claude-code-auto-mode-actually-explained-4ec90aa36086
+                - heading "Claude Code Auto Mode actually explained | by Marco Kotrotsos" [level=3] [ref=e804]
+                - generic [ref=e809]:
+                  - generic [ref=e811]: Medium · Marco Kotrotsos
+                  - generic [ref=e813]: 10+ likes · 3 weeks ago
+              - button "About this result" [ref=e814] [cursor=pointer]:
+                - img [ref=e817]
+            - generic [ref=e821]:
+              - emphasis [ref=e822]: Claude Code
+              - text: Auto Mode actually explained what it does, how it works, and when
+              - emphasis [ref=e823]: to
+              - text: trust it Every
+              - emphasis [ref=e824]: Claude Code
+              - text: user has the same problem.
+        - generic [ref=e826]:
+          - generic [ref=e831]:
+            - heading "People also search for" [level=2] [ref=e833]
+            - generic [ref=e835]:
+              - generic [ref=e836]:
+                - link "Claude --dangerously-skip-permissions command" [ref=e840] [cursor=pointer]:
+                  - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&q=Claude+--dangerously-skip-permissions+command&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ1QJ6BAghEAE
+                  - generic [ref=e841]:
+                    - generic [ref=e846]: Claude --dangerously-skip-permissions command
+                    - img [ref=e850]
+                - link "Claude Code auto mode" [ref=e855] [cursor=pointer]:
+                  - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&q=Claude+Code+auto+mode&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ1QJ6BAgwEAE
+                  - generic [ref=e856]:
+                    - generic [ref=e861]: Claude Code auto mode
+                    - img [ref=e865]
+                - link "Claude Code permissions mode" [ref=e870] [cursor=pointer]:
+                  - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&q=Claude+Code+permissions+mode&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ1QJ6BAgvEAE
+                  - generic [ref=e871]:
+                    - generic [ref=e876]: Claude Code permissions mode
+                    - img [ref=e880]
+                - link "Claude Code bypass permissions mode" [ref=e885] [cursor=pointer]:
+                  - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&q=Claude+Code+bypass+permissions+mode&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ1QJ6BAgtEAE
+                  - generic [ref=e886]:
+                    - generic [ref=e891]: Claude Code bypass permissions mode
+                    - img [ref=e895]
+              - generic [ref=e897]:
+                - link "Claude Code switch account" [ref=e901] [cursor=pointer]:
+                  - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&q=Claude+Code+switch+account&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ1QJ6BAgoEAE
+                  - generic [ref=e902]:
+                    - generic [ref=e907]: Claude Code switch account
+                    - img [ref=e911]
+                - link "Claude Code auto permission mode" [ref=e916] [cursor=pointer]:
+                  - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&q=Claude+Code+auto+permission+mode&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ1QJ6BAgkEAE
+                  - generic [ref=e917]:
+                    - generic [ref=e922]: Claude Code auto permission mode
+                    - img [ref=e926]
+                - link "Claude Code switch account GitHub" [ref=e931] [cursor=pointer]:
+                  - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&q=Claude+Code+switch+account+GitHub&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ1QJ6BAgjEAE
+                  - generic [ref=e932]:
+                    - generic [ref=e937]: Claude Code switch account GitHub
+                    - img [ref=e941]
+                - link "Claude Code switcher" [ref=e946] [cursor=pointer]:
+                  - /url: /search?sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&q=Claude+Code+switcher&sa=X&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ1QJ6BAgiEAE
+                  - generic [ref=e947]:
+                    - generic [ref=e952]: Claude Code switcher
+                    - img [ref=e956]
+          - navigation [ref=e958]:
+            - heading "Page navigation" [level=1] [ref=e959]
+            - text: "1"
+            - link "Page 2" [ref=e962] [cursor=pointer]:
+              - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&ei=u0vnafXDOfmBhbIPipiDqQQ&start=10&sa=N&sstk=Af77f_f7pp204Z8fQfGcKOvRLIofFRRpiTIG52mt1G0Ciu3sEOZ5-MaJ_CCGoweOQE4AQpYe9BvFLmAferpoN8upURMzaYeLZ4-H5Q&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8tMDegQIQRAE
+              - text: "2"
+            - link "Page 3" [ref=e964] [cursor=pointer]:
+              - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&ei=u0vnafXDOfmBhbIPipiDqQQ&start=20&sa=N&sstk=Af77f_f7pp204Z8fQfGcKOvRLIofFRRpiTIG52mt1G0Ciu3sEOZ5-MaJ_CCGoweOQE4AQpYe9BvFLmAferpoN8upURMzaYeLZ4-H5Q&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8tMDegQIQRAG
+              - text: "3"
+            - link "Page 4" [ref=e966] [cursor=pointer]:
+              - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&ei=u0vnafXDOfmBhbIPipiDqQQ&start=30&sa=N&sstk=Af77f_f7pp204Z8fQfGcKOvRLIofFRRpiTIG52mt1G0Ciu3sEOZ5-MaJ_CCGoweOQE4AQpYe9BvFLmAferpoN8upURMzaYeLZ4-H5Q&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8tMDegQIQRAI
+              - text: "4"
+            - link "Page 5" [ref=e968] [cursor=pointer]:
+              - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&ei=u0vnafXDOfmBhbIPipiDqQQ&start=40&sa=N&sstk=Af77f_f7pp204Z8fQfGcKOvRLIofFRRpiTIG52mt1G0Ciu3sEOZ5-MaJ_CCGoweOQE4AQpYe9BvFLmAferpoN8upURMzaYeLZ4-H5Q&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8tMDegQIQRAK
+              - text: "5"
+            - link "Page 6" [ref=e970] [cursor=pointer]:
+              - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&ei=u0vnafXDOfmBhbIPipiDqQQ&start=50&sa=N&sstk=Af77f_f7pp204Z8fQfGcKOvRLIofFRRpiTIG52mt1G0Ciu3sEOZ5-MaJ_CCGoweOQE4AQpYe9BvFLmAferpoN8upURMzaYeLZ4-H5Q&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8tMDegQIQRAM
+              - text: "6"
+            - link "Page 7" [ref=e972] [cursor=pointer]:
+              - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&ei=u0vnafXDOfmBhbIPipiDqQQ&start=60&sa=N&sstk=Af77f_f7pp204Z8fQfGcKOvRLIofFRRpiTIG52mt1G0Ciu3sEOZ5-MaJ_CCGoweOQE4AQpYe9BvFLmAferpoN8upURMzaYeLZ4-H5Q&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8tMDegQIQRAO
+              - text: "7"
+            - link "Page 8" [ref=e974] [cursor=pointer]:
+              - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&ei=u0vnafXDOfmBhbIPipiDqQQ&start=70&sa=N&sstk=Af77f_f7pp204Z8fQfGcKOvRLIofFRRpiTIG52mt1G0Ciu3sEOZ5-MaJ_CCGoweOQE4AQpYe9BvFLmAferpoN8upURMzaYeLZ4-H5Q&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8tMDegQIQRAQ
+              - text: "8"
+            - link "Page 9" [ref=e976] [cursor=pointer]:
+              - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&ei=u0vnafXDOfmBhbIPipiDqQQ&start=80&sa=N&sstk=Af77f_f7pp204Z8fQfGcKOvRLIofFRRpiTIG52mt1G0Ciu3sEOZ5-MaJ_CCGoweOQE4AQpYe9BvFLmAferpoN8upURMzaYeLZ4-H5Q&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8tMDegQIQRAS
+              - text: "9"
+            - link "Page 10" [ref=e978] [cursor=pointer]:
+              - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&ei=u0vnafXDOfmBhbIPipiDqQQ&start=90&sa=N&sstk=Af77f_f7pp204Z8fQfGcKOvRLIofFRRpiTIG52mt1G0Ciu3sEOZ5-MaJ_CCGoweOQE4AQpYe9BvFLmAferpoN8upURMzaYeLZ4-H5Q&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8tMDegQIQRAU
+              - text: "10"
+            - heading "Next" [level=2] [ref=e980]:
+              - link "Next" [ref=e981] [cursor=pointer]:
+                - /url: /search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&sca_esv=a3d7087c6650fbd0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949&ei=u0vnafXDOfmBhbIPipiDqQQ&start=10&sa=N&sstk=Af77f_f7pp204Z8fQfGcKOvRLIofFRRpiTIG52mt1G0Ciu3sEOZ5-MaJ_CCGoweOQE4AQpYe9BvFLmAferpoN8upURMzaYeLZ4-H5Q&ved=2ahUKEwi1jfLa2P6TAxX5QEEAHQrMIEUQ8NMDegQIQRAW
+                - generic [ref=e983]: Next
+        - navigation
+    - contentinfo [ref=e984]:
+      - heading "Footer links" [level=1] [ref=e985]
+      - generic [ref=e989]:
+        - generic [ref=e992]:
+          - generic [ref=e993]: Results are personalised
+          - generic [ref=e994]: "-"
+          - link "Try without personalisation" [ref=e996] [cursor=pointer]:
+            - /url: https://www.google.com/search?q=Claude+Code+switch+between+API+providers+mid+session+without+restart&peek_pws=0&sxsrf=ANbL-n6PMi4aXshbqyEVegEM30Ga0rk9BA:1776765883949
+            - generic [ref=e997]: Try without personalisation
+        - generic [ref=e999]:
+          - text: Algeria
+          - generic [ref=e1001]:
+            - button "Bouzareah - Based on your past activity" [ref=e1003] [cursor=pointer]:
+              - generic [ref=e1004]: Bouzareah
+              - generic [ref=e1006]:
+                - text: "-"
+                - generic [ref=e1007]: Based on your past activity
+            - text: "-"
+            - button "Update location" [ref=e1009] [cursor=pointer]: Update location
+        - generic [ref=e1012]:
+          - link "Help" [ref=e1013] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-DZ&fg=1
+          - link "Send feedback" [ref=e1014] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e1015] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-DZ&fg=1
+          - link "Terms" [ref=e1016] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-DZ&fg=1
