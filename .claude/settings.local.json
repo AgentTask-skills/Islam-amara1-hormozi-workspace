@@ -26,7 +26,11 @@
       "Bash(mv \"better-pdfs-pitch-decks-reports-using-claude-code\" .claude/skills/marketingskills/skills/ reports-generator)",
       "Bash(mv \"claude-code-ads-strategy-research-planning-analyzation-etc\" .claude/skills/marketingskills/skills/ ads-strategy)",
       "Bash(mv \"claude-code-ai-ads-factory\" .claude/skills/marketingskills/skills/ ad-factory)",
-      "Bash(mv \"claude-code-lead-segmentation-agent\" .claude/skills/marketingskills/skills/ lead-segmentation)"
+      "Bash(mv \"claude-code-lead-segmentation-agent\" .claude/skills/marketingskills/skills/ lead-segmentation)",
+      "Bash(cc-switch --version)",
+      "Bash(~/.claude/commands/provider-switch status *)",
+      "Bash(mkdir -p ~/.claude/skills)",
+      "Bash(cp -r /home/islam/projects/beckett-workspace/.claude/skills/provider-switch ~/.claude/skills/)"
     ]
   },
   "spinnerTipsEnabled": true
