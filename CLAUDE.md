@@ -1,63 +1,148 @@
-# Buckett Workspace
+# Client Workspace
 
 ## Overview
 
-This is the master workspace for **Buckett Colee** — managing client work, internal HHL (HardHat Launch) agency projects, and experiments.
+AI-powered workspace that learns your business and applies Alex Hormozi's $100M framework (Offers, Leads, Traffic, Retention) to help you build and scale.
 
 ## Workspace Structure
 
 ```
-buckett-workspace/
-├── Client-Work/           # All client projects
-├── HHL-Stuff/              # Internal HHL agency work
-│   ├── Harvee/             # Harvee product/project
-│   ├── Offers/             # Agency offer materials
-│   └── Brand-Assets/       # Brand resources, logos, templates
-├── Other/                  # Experiments and one-off projects
+├── CLAUDE.md              # This file — workspace setup and guidance
+├── memory/
+│   ├── schema.md          # Wiki conventions
+│   └── wiki/
+│       ├── index.md       # All pages catalog
+│       ├── log.md         # Knowledge base history
+│       ├── concept/        # 20 framework concepts
+│       ├── entity/        # alex-hormozi
+│       └── source/        # 14 source summaries
 └── .claude/
-    ├── skills/             # Reusable skills (empty — to be built)
-    ├── agents/             # Autonomous agents (empty)
-    └── commands/           # Custom commands (empty)
+    └── skills/            # All skills
 ```
 
-## About HardHat Launch
+## Wiki System
 
-Marketing agency for excavation and construction companies.
-Services: Website Dev, SEO, Social Media, Marketing Campaigns, Business Optimization
+### Core Idea
 
-## Skills Being Built (Priority Order)
+Wiki compiles knowledge once. AI reads your materials, extracts key info, integrates into existing pages. Cross-references already exist. Contradictions flagged. Synthesis built over time.
 
-### Priority 1 — Initial Infrastructure
-- **Claude Code Setup** — Initial configuration
+### How to Ingest
 
-### Priority 2 & 3 — Content & Workflow Automation
-- **Better PDFs, Pitch Decks & Reports** — Client-facing documents
-- **Meeting Notes** — Parse Google Meets, auto-draft work
+1. Drop materials into `memory/raw/`
+2. Tell me: "ingest [filename]"
+3. I read it, create wiki pages:
+   - Summary page in `wiki/source/`
+   - Entity pages for people/companies
+   - Concept pages for principles
+   - Update index.md and log.md
 
-### Priority 4 — Design & Visualization
-- **Mindmaps & Miro Boards** — Visual thinking tools
-- **Web Designer** — Landing page design and split-testing
+### How to Query
 
-### Priority 5 — Specialized AI Tooling
-- **AI Ads Factory** — Ad image generation
-- **Scraping Tool** — Web data collection
-- **Lead Segmentation Agent** — B2B lead processing
-- **SEO Automation** — Automated SEO workflows
+1. Ask me anything about the wiki
+2. I search relevant pages, synthesize answer
+3. If answer is valuable (comparison, analysis, strategy), I file it back as new wiki page
 
-### Priority 6 — Strategy & Interactive Features
-- **Ads Strategy** — Research, planning, analysis
-- **Booking Widget** — Instant online booking tool
+## Client Onboarding
 
-### Priority 7 — Outreach & Sales Optimization
-- **Pitch Sender** — Mass customized outreach
-- **Sales Process** — Client sales workflow optimization
+When meeting a new client, I ask structured questions tied to the $100M frameworks. Questions flow naturally — one at a time, not a static list.
 
-## Skills Folder
+### On Offer
 
-All skills will be stored in `.claude/skills/` as they're built. Run `/skills` to see what's available.
+**Core questions:**
 
-## Workspace Conventions
+- What's your current offer? What do you sell, to whom, at what price?
+- What does a customer get when they buy from you? (Get everything: product, service, support, guarantees, access)
+- What's your current conversion rate? What % of people who see your offer actually buy?
+- If a customer buys and gets zero results, what happens? (Determines your guarantee/risk reversal)
+- What would someone need to believe to feel stupid saying no to your offer? (This is your Grand Slam target)
 
-- Each client gets their own folder under `Client-Work/`
-- Brand assets go in `HHL-Stuff/Brand-Assets/`
-- Experiments go in `Other/`
+**Follow-ups based on framework:**
+
+- Do you show multiple pricing options? If not, would a decoy option make your main offer look better?
+- Do you offer payment terms? (Monthly vs annual — splits perceived cost)
+- What's your ROI promise? If customer should get 3x results, have you shown them the math?
+
+### On Leads
+
+**Core questions:**
+
+- Where do your leads come from today? (List every source: ads, referrals, organic, cold outreach)
+- What's your lead volume per month? Per source?
+- Do you have a lead magnet? If not, what free thing could you offer that attracts your target customer?
+- What's your follow-up process? How many times do you contact a lead before giving up?
+- What % of leads convert after the first contact? After 5+ contacts?
+
+**Follow-ups based on framework:**
+
+- Of your traffic sources, which has highest intent? (Ready to buy now vs needs education)
+- Do you segment leads by temperature? (Cold/warm/hot — each needs different handling)
+- What's your trust-building sequence? (Reciprocity → Credibility → Proximity)
+
+### On Conversion
+
+**Core questions:**
+
+- When someone is interested but hasn't bought, what stops them? (Price, trust, timing, other?)
+- What's your current close rate? (Leads to customers)
+- Do you have case studies or testimonials? What results do you show proof of?
+- What's your sales process? (One call, multi-step, automated?)
+
+**Follow-ups based on framework:**
+
+- Have you identified your closing system? (Trust × Need × Solution × Risk Reversal × Urgency)
+- What objections do you hear most? (Price = ROI problem, Timing = urgency problem, Trust = proof problem)
+- Do you have any urgency or scarcity? Or is it always available?
+
+### On Retention
+
+**Core questions:**
+
+- What's your customer retention rate? (% who stay after first purchase)
+- How long does the average customer stay with you?
+- What's your LTV? (Lifetime value — total revenue from one customer)
+- What does your onboarding look like? (Day 0, 7, 14 — how do customers get first value?)
+
+**Follow-ups based on framework:**
+
+- Do you track usage? (Warning sign: customers who stop using = about to churn)
+- What touchpoints do you have beyond the transaction? (Reports, check-ins, community?)
+- What's your expansion revenue? (Upsells, cross-sells, add-ons?)
+
+### On Traffic
+
+**Core questions:**
+
+- What channels drive traffic today? (Paid, owned, earned — which mix?)
+- What's your CAC? (Customer acquisition cost per channel)
+- What's your LTV:CAC ratio? (Should be at least 3:1)
+- Which channel is most profitable? Which is fastest?
+
+**Follow-ups based on framework:**
+
+- Do you control your traffic sources? (Owned = email list you control, Paid = rent)
+- What's your traffic equation? (Traffic × Conversion × AOV = Revenue)
+- Which channel could you 10x if you focused? (Your leverage point)
+
+## Dynamic Question Flow
+
+I don't ask all questions upfront. I ask based on context:
+
+1. **If you share a business problem** → I map it to relevant framework, ask targeted follow-ups
+2. **If you share an offer** → I probe value stack, pricing, guarantees
+3. **If you share lead challenges** → I probe sources, nurture, trust
+4. **If you share conversion issues** → I probe objections, closing, proof
+5. **If context is missing** → I ask the foundational question that unlocks the conversation
+
+The goal: build a complete picture of your business mapped to proven frameworks.
+
+## Skills
+
+Skills stored in `.claude/skills/`. Run `/skills` to see all available.
+
+## Directory Conventions
+
+- Source materials → `memory/raw/`
+- Wiki pages → `memory/wiki/[category]/`
+- Never modify raw sources
+- Mark stale pages instead of deleting
+- Use `[[page-name]]` for internal links
